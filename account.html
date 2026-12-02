@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="robots" content="noindex,nofollow"/>
+<meta name="referrer" content="no-referrer"/>
+<title>Instructor sign in | POLISH BLEED CONTROL SYSTEM</title>
+<link rel="icon" href="assets/icons/favicon-pbcs-64.png"/>
+<link rel="stylesheet" href="assets/css/style.css?v=20261123-central"/>
+<link rel="stylesheet" href="assets/css/account.css?v=20261110-dostep"/>
+<script defer src="assets/js/portal-config.js?v=20261123-portal"></script>
+<script defer src="assets/js/portal-auth.js?v=20261129-session-limit"></script>
+<script defer src="assets/js/account.js?v=20261123-invitefix"></script>
+</head>
+<body class="account-page">
+<main class="account-card">
+<a href="./" aria-label="Polish Bleed Control System, home"><img class="account-logo" src="assets/images/logo-pbcs.webp" width="600" height="600" alt="POLISH BLEED CONTROL SYSTEM"/></a>
+<p class="account-kicker">INSTRUCTOR PORTAL</p>
+<h1>Invitation-only access</h1>
+<p>The organiser creates accounts after confirming qualifications. Invitations will be sent to the email address provided once this portal is connected.</p>
+<p id="account-message" class="account-message" role="status" aria-live="polite">Checking sign-in availability…</p>
+<form id="login-form" hidden>
+<label for="account-login-email">Email address</label>
+<input id="account-login-email" type="email" autocomplete="username" maxlength="254" required/>
+<label for="account-login-password">Password</label>
+<input id="account-login-password" type="password" autocomplete="current-password" required/>
+<div id="account-captcha"></div>
+<button id="sign-in-submit" class="button" type="submit">Sign in</button>
+<button id="reset-password" class="account-text-button" type="button">Forgot password?</button>
+</form>
+<div id="account-connected" hidden>
+<p>Signed-in address: <strong id="account-email"></strong></p>
+<button id="open-password-form" class="account-text-button" type="button" hidden>Set or change password</button>
+<form id="password-form" hidden>
+<label for="account-new-password">Set a password — at least 12 characters</label>
+<input id="account-new-password" type="password" minlength="12" autocomplete="new-password" required/>
+<label for="account-repeat-password">Repeat password</label>
+<input id="account-repeat-password" type="password" minlength="12" autocomplete="new-password" required/>
+<button id="set-password-submit" class="button" type="submit">Save password</button>
+</form>
+<div class="account-actions"><a class="button" href="./#panel/home">Open the portal ↗</a><button class="account-text-button" id="account-sign-out" type="button">Sign out</button></div>
+</div>
+<div class="account-help"><b>Need an invitation?</b><p>Contact the organiser: stop@h-core.edu.pl.</p></div>
+<a class="account-back" href="./#panel/home">← Back to the portal</a>
+<noscript><p>JavaScript must be enabled to sign in.</p></noscript>
+</main>
+</body>
+</html>
