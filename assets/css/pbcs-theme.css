@@ -292,7 +292,7 @@ body.guest-mode #visitor .brand-logo {
 .sidebar .portal-logo-frame {
   display: block;
   width: 100%;
-  max-width: 218px;
+  max-width: 228px;
   padding: 0;
   background: transparent;
 }
@@ -502,5 +502,65 @@ body.guest-mode #visitor .sk-topics::before {
 }
 @media (max-width: 359px) {
   body.guest-mode #visitor .brand-link { width: 210px; }
+}
+
+/* Etched surface and larger diagonal colour facets across the public page. */
+body.guest-mode #visitor .hero-real {
+  background-image:
+    repeating-linear-gradient(135deg, transparent 0 21px, #e6f0ee12 22px, transparent 23px 46px),
+    radial-gradient(circle, #f8f2ed30 .9px, transparent 1.3px),
+    linear-gradient(152deg, transparent 0 61%, #f4d0d010 61.2% 74%, transparent 74.2%),
+    linear-gradient(114deg, #16262d 0 54%, #29404a 54.2% 70%, #532e3a 70.2% 100%);
+  background-size: auto, 25px 25px, auto, auto;
+}
+body.guest-mode #visitor #program {
+  background-image:
+    repeating-linear-gradient(135deg, transparent 0 24px, #283c4210 25px, transparent 26px 51px),
+    radial-gradient(circle, #25383c1e .9px, transparent 1.3px),
+    linear-gradient(153deg, transparent 0 66%, #d5dddaaa 66.2% 81%, transparent 81.2%),
+    linear-gradient(165deg, #edf0ed, #e4e9e7 71%, #f0eee9);
+  background-size: auto, 28px 28px, auto, auto;
+}
+body.guest-mode #visitor .instructor-zone {
+  background-image:
+    repeating-linear-gradient(135deg, transparent 0 21px, #e6f0ee17 22px, transparent 23px 46px),
+    radial-gradient(circle, #f8f2ed33 .9px, transparent 1.3px),
+    linear-gradient(155deg, transparent 0 59%, #ffffff12 59.2% 72%, transparent 72.2%),
+    linear-gradient(115deg, #283c45 0 51%, #172b34 51.2% 73%, #3b2932 73.2% 100%) !important;
+  background-size: auto, 25px 25px, auto, auto;
+}
+body.guest-mode #visitor .sk-centres {
+  background-image:
+    repeating-linear-gradient(135deg, transparent 0 24px, #283c4210 25px, transparent 26px 51px),
+    radial-gradient(circle, #25383c1a .9px, transparent 1.3px),
+    linear-gradient(152deg, #e3e9e6 0 56%, #d8e1de 56.2% 73%, #e5eae9 73.2%);
+  background-size: auto, 28px 28px, auto;
+}
+body.guest-mode #visitor .sk-simple-dates {
+  background-image:
+    repeating-linear-gradient(135deg, transparent 0 21px, #e6f0ee1a 22px, transparent 23px 46px),
+    radial-gradient(circle, #f8f2ed3b .9px, transparent 1.3px),
+    linear-gradient(155deg, transparent 0 58%, #ffffff15 58.2% 72%, transparent 72.2%),
+    linear-gradient(115deg, #642433 0 49.8%, #442b36 50% 51.2%, #1c2c35 51.4% 100%);
+  background-size: auto, 25px 25px, auto, auto;
+}
+#visitor .sk-simple-dates .sk-dates-photo { background: #23323a; }
+body.guest-mode #visitor .sk-topics {
+  background-image:
+    repeating-linear-gradient(135deg, transparent 0 24px, #283c4210 25px, transparent 26px 51px),
+    radial-gradient(circle, #25383c1d .9px, transparent 1.3px),
+    linear-gradient(151deg, #edf0ed 0 64%, #dfe6e2 64.2% 76%, #f0eee9 76.2%);
+  background-size: auto, 28px 28px, auto;
+}
+
+@media (max-width: 640px) {
+  body.guest-mode #visitor .hero-real,
+  body.guest-mode #visitor .instructor-zone,
+  body.guest-mode #visitor .sk-simple-dates {
+    background-size: auto, 30px 30px, auto, auto;
+  }
+  body.guest-mode #visitor #program { background-size: auto, 34px 34px, auto, auto; }
+  body.guest-mode #visitor .sk-centres,
+  body.guest-mode #visitor .sk-topics { background-size: auto, 34px 34px, auto; }
 }
 
