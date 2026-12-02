@@ -375,7 +375,7 @@ body.guest-mode #visitor .instructor-zone::before {
   position: absolute;
   inset: 0;
   z-index: 0;
-  opacity: .5;
+  opacity: .18;
   pointer-events: none;
   background-image: url("../images/pbcs-camo-watermark.svg"), url("../images/pbcs-paper-grain.svg");
   background-position: center, 0 0;
