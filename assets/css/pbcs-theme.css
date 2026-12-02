@@ -139,9 +139,9 @@ body.guest-mode #visitor .hero-actions .hero-secondary:hover {
   background: #ffffff13;
 }
 body.guest-mode #visitor .hero-photo-wrap {
-  background: linear-gradient(145deg, #34393d, #171a1d);
-  border: 1px solid #ffffff27;
-  box-shadow: 0 25px 55px #00000030;
+  background: linear-gradient(145deg, #f9f8f5, #efeee9);
+  border: 0;
+  box-shadow: none;
 }
 #visitor .sk-hero-photo-stack .sk-hero-detail-photo {
   border: 1px solid #ffffff40;
@@ -384,9 +384,9 @@ body.guest-mode #visitor .hero-content {
 body.guest-mode #visitor .hero-text h1 .outline-red { color: #dce1e2; }
 body.guest-mode #visitor .hero-text p { color: #ced5d6; }
 body.guest-mode #visitor .hero-photo-wrap {
-  background: #34393d;
-  border-color: #e4e9e945;
-  box-shadow: 0 22px 60px #080a0b70;
+  background: linear-gradient(145deg, #f9f8f5, #efeee9);
+  border: 0;
+  box-shadow: none;
 }
 
 body.guest-mode #visitor #program {
