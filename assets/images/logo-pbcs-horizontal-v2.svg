@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 190" role="img" aria-labelledby="title desc">
+  <title id="title">PBCS — Polish Bleed Control System</title>
+  <desc id="desc">Wide graphite badge with a silver medical star, crimson mark and Polish flag.</desc>
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#26343b"/>
+      <stop offset=".52" stop-color="#11191e"/>
+      <stop offset="1" stop-color="#202c32"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#f9faf8"/>
+      <stop offset=".27" stop-color="#a6b0b4"/>
+      <stop offset=".52" stop-color="#edf0ee"/>
+      <stop offset=".78" stop-color="#8d9ba0"/>
+      <stop offset="1" stop-color="#e1e6e5"/>
+    </linearGradient>
+    <linearGradient id="type" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".53" stop-color="#e2e8e7"/>
+      <stop offset="1" stop-color="#bdc8ca"/>
+    </linearGradient>
+    <clipPath id="plate"><rect x="3" y="3" width="614" height="184" rx="10"/></clipPath>
+  </defs>
+  <rect x="3" y="3" width="614" height="184" rx="10" fill="url(#base)" stroke="url(#metal)" stroke-width="3"/>
+  <g clip-path="url(#plate)">
+    <path d="M4 175h613" stroke="#9b0018" stroke-width="8"/>
+    <path d="M172 17v154" stroke="#bac5c7" stroke-opacity=".35" stroke-width="2"/>
+    <g fill="none" stroke="#d5dedf" stroke-width="1" opacity=".1">
+      <path d="M407-40c67 72 91 146 69 230M447-38c68 80 82 150 56 232M494-34c60 76 72 147 47 222"/>
+      <path d="M174 50c140 37 293 37 445 0M174 106c140 37 293 37 445 0"/>
+    </g>
+  </g>
+  <path d="M68 29h41v31l27-16 20 34-27 16 27 16-20 34-27-16v31H68v-31l-27 16-20-34 27-16-27-16 20-34 27 16V29Z" fill="#172126" stroke="url(#metal)" stroke-width="8" stroke-linejoin="round"/>
+  <path d="m55 111 21-14-10-10 22-4 9-17 10 13 20-8-12 18 18 8-24 2-12 16-11-12-25 16 7-13Z" fill="#a70019"/>
+  <circle cx="129" cy="74" r="3" fill="#a70019"/>
+  <path d="m38 164 113-4-10 7-103 3Z" fill="#f7f8f6"/>
+  <path d="m38 172 106-4-8 7-98 2Z" fill="#c4122c"/>
+  <text x="190" y="112" fill="url(#type)" font-family="Arial,Helvetica,sans-serif" font-size="105" font-weight="900" letter-spacing="1">PBCS</text>
+  <path d="M193 123h393" stroke="#ae0820" stroke-width="5"/>
+  <text x="193" y="157" fill="#f3f6f4" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="750" letter-spacing="0">POLISH BLEED CONTROL SYSTEM</text>
+</svg>

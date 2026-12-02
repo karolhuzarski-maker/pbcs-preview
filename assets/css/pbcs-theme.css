@@ -330,3 +330,177 @@ body.guest-mode #visitor .brand-logo {
   body.guest-mode #visitor .brand-link { width: min(216px, 56vw); }
 }
 
+/* A larger, simpler wordmark. The full name remains readable at header size. */
+body.guest-mode #visitor .brand-link { flex-basis: 350px; width: 350px; }
+body.guest-mode #visitor .sitebar,
+body.guest-mode #visitor .header-inside { min-height: 112px; }
+.account-logo { width: 390px; max-width: 100%; }
+
+/* The public page alternates slate and warm paper rather than dropping from
+   one dark hero into an uninterrupted run of white sections. */
+body.guest-mode #visitor .hero-real {
+  position: relative;
+  isolation: isolate;
+  background: linear-gradient(119deg, #162128 0%, #23343c 56%, #503039 100%);
+  border-bottom: 0;
+}
+body.guest-mode #visitor .hero-real::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 40%;
+  background: linear-gradient(165deg, #96334340, #14242a00 72%);
+  transform: skewX(-15deg) translateX(10%);
+  pointer-events: none;
+}
+body.guest-mode #visitor .hero-real::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -1px;
+  height: 66px;
+  background: #edf0ed;
+  clip-path: polygon(0 100%, 100% 100%, 100% 15%, 0 82%);
+  pointer-events: none;
+}
+body.guest-mode #visitor .hero-content {
+  position: relative;
+  z-index: 1;
+  padding-bottom: 115px;
+}
+body.guest-mode #visitor .hero-text h1 .outline-red { color: #efc6cc; }
+body.guest-mode #visitor .hero-photo-wrap {
+  border-color: #e4eded45;
+  box-shadow: 0 28px 75px #080f1390;
+}
+
+body.guest-mode #visitor #program {
+  background: linear-gradient(165deg, #edf0ed, #e6e9e8 70%, #f0eee9);
+  border: 0;
+}
+body.guest-mode #visitor .hero-real + #program { padding-top: 96px; }
+#visitor #program .program-card { box-shadow: 0 18px 34px #17202712; }
+
+body.guest-mode #visitor .instructor-zone {
+  position: relative;
+  overflow: hidden;
+  color: #f3f5f2;
+  background: linear-gradient(120deg, #283b43 0%, #1a282f 68%, #30242b 100%) !important;
+  border: 0;
+}
+body.guest-mode #visitor .instructor-zone::before {
+  content: "";
+  display: block !important;
+  position: absolute;
+  inset: -1px 0 auto;
+  height: 42px;
+  background: #f0eee9;
+  clip-path: polygon(0 0, 100% 0, 100% 7%, 0 100%);
+  pointer-events: none;
+}
+body.guest-mode #visitor .instructor-zone .sk-inst-layout { position: relative; }
+#visitor .instructor-zone .v2-kicker { color: #e9b9be; }
+body.guest-mode #visitor .instructor-zone .sk-inst-copy h2 { color: #f6f7f4 !important; }
+body.guest-mode #visitor .instructor-zone .sk-inst-copy h2 span { color: #f2b9c3 !important; }
+body.guest-mode #visitor .instructor-zone .sk-inst-layout > .sk-inst-copy > p { color: #d3dddc !important; }
+body.guest-mode #visitor .instructor-zone .sk-inst-copy .sk-inst-lead { color: #fff !important; }
+#visitor .instructor-zone .sk-inst-who strong { color: #fff; }
+#visitor .instructor-zone .sk-inst-tags li {
+  color: #e3e9e9;
+  border-color: #e3e9e94a;
+  background: #ffffff10;
+}
+#visitor .instructor-zone .sk-inst-tags li::before { background: #d92640; }
+#visitor .instructor-zone .sk-inst-actions .button.secondary {
+  color: #f6f7f4;
+  border-color: #ced8d78c;
+  background: #ffffff0a;
+}
+#visitor .instructor-zone .sk-inst-actions .button.secondary:hover {
+  color: #172027;
+  border-color: #fff;
+  background: #fff;
+}
+#visitor .instructor-zone .sk-inst-aside { color: #1b262d; }
+#visitor .instructor-zone .sk-inst-aside p { color: #56636b; }
+
+body.guest-mode #visitor .sk-centres {
+  position: relative;
+  background: #e5eae9;
+  border: 0;
+}
+body.guest-mode #visitor .sk-centres::before {
+  content: "";
+  position: absolute;
+  inset: -1px 0 auto;
+  height: 35px;
+  background: #202e35;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 7%);
+  pointer-events: none;
+}
+#visitor .sk-centres-collage { filter: drop-shadow(0 18px 30px #17202720); }
+
+body.guest-mode #visitor .sk-simple-dates {
+  position: relative;
+  overflow: hidden;
+  color: #fff;
+  background: linear-gradient(116deg, #5f2330 0%, #392630 43%, #1d2a31 100%);
+}
+body.guest-mode #visitor .sk-simple-dates::before {
+  content: "";
+  position: absolute;
+  inset: -1px 0 auto;
+  height: 38px;
+  background: #e5eae9;
+  clip-path: polygon(0 0, 100% 0, 100% 9%, 0 100%);
+  pointer-events: none;
+}
+body.guest-mode #visitor .sk-simple-dates .sk-dates-layout { position: relative; }
+#visitor .sk-simple-dates .v2-kicker { color: #f1c6cb; }
+#visitor .sk-simple-dates h2 { color: #fff; }
+#visitor .sk-simple-dates h2 span { color: #f4c3c9; }
+#visitor .sk-simple-dates .sk-dates-copy p { color: #e4e6e3; }
+#visitor .sk-simple-dates .sk-dates-photo {
+  border: 1px solid #ffffff55;
+  box-shadow: 0 24px 60px #0e161b70;
+}
+
+body.guest-mode #visitor .sk-topics {
+  position: relative;
+  background: #edf0ed;
+}
+body.guest-mode #visitor .sk-topics::before {
+  content: "";
+  position: absolute;
+  inset: -1px 0 auto;
+  height: 34px;
+  background: #232b31;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 8%);
+  pointer-events: none;
+}
+#visitor .sk-topics .sitecontainer { position: relative; }
+
+/* Keep the larger wordmark within the available space at each breakpoint. */
+@media (min-width: 1001px) and (max-width: 1180px) {
+  body.guest-mode #visitor .brand-link { flex-basis: 285px; width: 285px; }
+  #visitor .header-inside { gap: 18px; }
+  #visitor .sitenav { gap: 14px; }
+}
+@media (max-width: 1000px) {
+  body.guest-mode #visitor .brand-link { flex: 0 0 280px; width: 280px; }
+}
+@media (max-width: 640px) {
+  body.guest-mode #visitor .brand-link { flex: 0 0 auto; width: min(250px, 62vw); }
+  body.guest-mode #visitor .sitebar,
+  body.guest-mode #visitor .header-inside { min-height: 88px; }
+  body.guest-mode #visitor .hero-content { padding-bottom: 91px; }
+  body.guest-mode #visitor .hero-real::after { height: 38px; }
+  body.guest-mode #visitor .hero-real + #program { padding-top: 68px; }
+  body.guest-mode #visitor .instructor-zone::before,
+  body.guest-mode #visitor .sk-simple-dates::before { height: 25px; }
+  body.guest-mode #visitor .sk-centres::before,
+  body.guest-mode #visitor .sk-topics::before { height: 22px; }
+}
+@media (max-width: 359px) {
+  body.guest-mode #visitor .brand-link { width: 210px; }
+}
+
