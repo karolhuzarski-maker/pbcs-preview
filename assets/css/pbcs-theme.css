@@ -193,6 +193,28 @@ body.guest-mode #visitor .instructor-zone {
 
 /* Portal: the same identity, with light surfaces for dense task views. */
 body:not(.guest-mode) { background: var(--pbcs-paper); color: var(--pbcs-ink); }
+body:not(.guest-mode) .shell .main {
+  position: relative;
+  isolation: isolate;
+  background: var(--pbcs-paper);
+}
+body:not(.guest-mode) .shell .main::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: .18;
+  background-image: url("../images/pbcs-camo-watermark.svg"), url("../images/pbcs-paper-grain.svg");
+  background-position: center top, 0 0;
+  background-size: 1440px 780px, 256px 256px;
+  background-repeat: repeat-y, repeat;
+}
+body:not(.guest-mode) .shell .main > .topbar,
+body:not(.guest-mode) .shell .main > main {
+  position: relative;
+  z-index: 1;
+}
 .sidebar {
   background: var(--pbcs-graphite-soft);
   border-right: 1px solid #ffffff18;
