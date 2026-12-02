@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 190" role="img" aria-labelledby="title description">
+  <title id="title">PBCS — Polish Bleed Control System</title>
+  <desc id="description">Horizontal graphite and silver mark with a medical star, crimson detail and Polish flag accent.</desc>
+  <defs>
+    <linearGradient id="plate" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#26343b"/>
+      <stop offset=".46" stop-color="#11191e"/>
+      <stop offset="1" stop-color="#202c32"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f4f6f4"/>
+      <stop offset=".25" stop-color="#a2adb0"/>
+      <stop offset=".49" stop-color="#e1e6e5"/>
+      <stop offset=".75" stop-color="#7c8a8e"/>
+      <stop offset="1" stop-color="#dce2e1"/>
+    </linearGradient>
+    <linearGradient id="letters" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".38" stop-color="#c4cecf"/>
+      <stop offset=".57" stop-color="#f3f5f4"/>
+      <stop offset="1" stop-color="#929fa3"/>
+    </linearGradient>
+    <pattern id="texture" width="13" height="13" patternUnits="userSpaceOnUse">
+      <path d="M0 13 13 0" stroke="#b4c0c2" stroke-width=".45" opacity=".1"/>
+    </pattern>
+    <clipPath id="outline"><rect x="3" y="3" width="614" height="184" rx="12"/></clipPath>
+  </defs>
+
+  <rect x="3" y="3" width="614" height="184" rx="12" fill="url(#plate)" stroke="url(#steel)" stroke-width="3"/>
+  <g clip-path="url(#outline)">
+    <rect x="6" y="6" width="608" height="178" fill="url(#texture)"/>
+    <path d="M179 3v184" stroke="#a5b1b5" stroke-opacity=".36" stroke-width="1.5"/>
+    <path d="M182 3v184" stroke="#050b0e" stroke-opacity=".85"/>
+    <path d="M185 178h430" stroke="#990015" stroke-width="5"/>
+    <g fill="none" stroke="#a6b0b4" stroke-width=".7" opacity=".14">
+      <path d="M400-44c89 65 124 157 89 275M440-40c89 72 116 165 80 265M474-37c82 75 105 165 75 260"/>
+      <path d="M185 44c150 37 288 37 430 0M185 95c150 37 288 37 430 0M185 145c150 37 288 37 430 0"/>
+    </g>
+  </g>
+  <rect x="14" y="14" width="154" height="162" rx="8" fill="#10181c" fill-opacity=".58" stroke="#a6b0b4" stroke-opacity=".35"/>
+  <path d="M78 39h28v27l23-13 14 25-23 13 23 13-14 25-23-13v27H78v-27l-23 13-14-25 23-13-23-13 14-25 23 13V39Z" fill="#162126" stroke="url(#steel)" stroke-width="6" stroke-linejoin="round"/>
+  <path d="m63 108 17-11-8-7 18-3 6-14 7 11 15-6-10 15 16 6-22 2-7 13-8-11-20 12 5-11Z" fill="#990015"/>
+  <circle cx="121" cy="79" r="3" fill="#990015"/>
+  <path d="m48 154 94-2-8 7-86 2Z" fill="#f0f3f2"/>
+  <path d="m48 162 89-2-7 7-82 1Z" fill="#a30018"/>
+
+  <text x="198" y="47" fill="#c7d0d1" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="1.25">POLISH BLEED CONTROL SYSTEM</text>
+  <text x="191" y="131" fill="url(#letters)" font-family="Arial,Helvetica,sans-serif" font-size="94" font-weight="900" letter-spacing="2">PBCS</text>
+  <path d="M197 143h368" stroke="#990015" stroke-width="5"/>
+  <text x="197" y="168" fill="#c4cfd0" font-family="Arial,Helvetica,sans-serif" font-size="15.5" font-weight="700" letter-spacing="2.1">POLISH STANDARD · GLOBAL REACH</text>
+</svg>

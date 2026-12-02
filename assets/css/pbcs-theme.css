@@ -264,3 +264,69 @@ body.account-page {
 @media (max-width: 900px) {
   body.guest-mode #visitor .hero-content { padding-top: 30px; padding-bottom: 48px; }
 }
+
+/* Horizontal brand mark for the website and every portal entry point.
+   Keep the circular seal for favicons and social imagery. */
+body.guest-mode #visitor .brand-link {
+  flex: 0 0 260px;
+  width: 260px;
+}
+body.guest-mode #visitor .brand-mark {
+  width: 100%;
+  aspect-ratio: 620 / 190;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  overflow: visible;
+}
+body.guest-mode #visitor .brand-logo {
+  position: static;
+  display: block;
+  width: 100%;
+  max-height: none;
+  height: auto;
+  margin: 0;
+  object-fit: contain;
+}
+.sidebar .brand { padding-inline: 0; }
+.sidebar .portal-logo-frame {
+  display: block;
+  width: 100%;
+  max-width: 218px;
+  padding: 0;
+  background: transparent;
+}
+.sidebar .portal-brand-mark {
+  width: 100%;
+  aspect-ratio: 620 / 190;
+  border-radius: 0;
+  overflow: visible;
+}
+.sidebar .portal-brand-mark .private-logo {
+  position: static;
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  object-fit: contain;
+}
+.account-logo {
+  width: 320px;
+  max-width: 100%;
+  border-radius: 0;
+}
+@media (min-width: 1001px) and (max-width: 1120px) {
+  body.guest-mode #visitor .brand-link { flex-basis: 218px; width: 218px; }
+  #visitor .sitenav { gap: 12px; }
+}
+@media (max-width: 1000px) {
+  body.guest-mode #visitor .brand-link { flex: 0 0 auto; width: min(240px, 56vw); }
+}
+@media (max-width: 460px) {
+  body.guest-mode #visitor .brand-link { width: min(216px, 56vw); }
+}
+
