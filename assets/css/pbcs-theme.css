@@ -264,76 +264,73 @@ body.account-page {
   body.guest-mode #visitor .hero-content { padding-top: 30px; padding-bottom: 48px; }
 }
 
-/* Horizontal brand mark for the website and every portal entry point.
-   Keep the circular seal for favicons and social imagery. */
+/* The original circular PBCS emblem is the primary brand at every entry point. */
+body.guest-mode #visitor .sitebar { height: auto; }
+body.guest-mode #visitor .sitebar,
+body.guest-mode #visitor .header-inside { min-height: 184px; }
 body.guest-mode #visitor .brand-link {
-  flex: 0 0 260px;
-  width: 260px;
+  flex: 0 0 174px;
+  width: 174px;
+  gap: 0;
 }
 body.guest-mode #visitor .brand-mark {
+  display: block;
   width: 100%;
-  aspect-ratio: 620 / 190;
-  border: 0;
-  border-radius: 0;
-  box-shadow: none;
-  overflow: visible;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 1px solid #ffffff42;
+  border-radius: 50%;
+  box-shadow: 0 10px 24px #07111644;
 }
 body.guest-mode #visitor .brand-logo {
   position: static;
   display: block;
   width: 100%;
+  height: 100%;
   max-height: none;
-  height: auto;
   margin: 0;
-  object-fit: contain;
+  border-radius: 50%;
+  object-fit: cover;
+  filter: none;
 }
+.sidebar { overflow-y: auto; }
 .sidebar .brand { padding-inline: 0; }
 .sidebar .portal-logo-frame {
   display: block;
-  width: 100%;
-  max-width: 228px;
+  width: 180px;
+  max-width: 100%;
   padding: 0;
   background: transparent;
 }
 .sidebar .portal-brand-mark {
+  display: block;
   width: 100%;
-  aspect-ratio: 620 / 190;
-  border-radius: 0;
-  overflow: visible;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 1px solid #ffffff40;
+  border-radius: 50%;
 }
 .sidebar .portal-brand-mark .private-logo {
   position: static;
   display: block;
   width: 100%;
+  height: 100%;
   max-width: 100%;
-  height: auto;
   margin: 0;
   padding: 0;
-  border-radius: 0;
+  border-radius: 50%;
   background: transparent;
-  object-fit: contain;
+  object-fit: cover;
 }
 .account-logo {
-  width: 320px;
-  max-width: 100%;
-  border-radius: 0;
+  display: block;
+  width: 220px;
+  max-width: min(100%, 55vw);
+  height: auto;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
 }
-@media (min-width: 1001px) and (max-width: 1120px) {
-  body.guest-mode #visitor .brand-link { flex-basis: 218px; width: 218px; }
-  #visitor .sitenav { gap: 12px; }
-}
-@media (max-width: 1000px) {
-  body.guest-mode #visitor .brand-link { flex: 0 0 auto; width: min(240px, 56vw); }
-}
-@media (max-width: 460px) {
-  body.guest-mode #visitor .brand-link { width: min(216px, 56vw); }
-}
-
-/* A larger, simpler wordmark. The full name remains readable at header size. */
-body.guest-mode #visitor .brand-link { flex-basis: 350px; width: 350px; }
-body.guest-mode #visitor .sitebar,
-body.guest-mode #visitor .header-inside { min-height: 112px; }
-.account-logo { width: 390px; max-width: 100%; }
 
 /* A restrained editorial rhythm: real training photographs, warm paper,
    one petrol section, and the existing PBCS crimson used as an accent. */
@@ -438,24 +435,28 @@ body.guest-mode #visitor .sk-topics {
   border-top: 1px solid #ffffff20;
 }
 
-/* The wordmark and section spacing keep their proportions on smaller screens. */
+/* Keep the emblem clear without crowding the navigation on narrow screens. */
 @media (min-width: 1001px) and (max-width: 1180px) {
-  body.guest-mode #visitor .brand-link { flex-basis: 285px; width: 285px; }
+  body.guest-mode #visitor .brand-link { flex-basis: 158px; width: 158px; }
+  body.guest-mode #visitor .sitebar,
+  body.guest-mode #visitor .header-inside { min-height: 170px; }
   #visitor .header-inside { gap: 18px; }
   #visitor .sitenav { gap: 14px; }
 }
 @media (max-width: 1000px) {
-  body.guest-mode #visitor .brand-link { flex: 0 0 280px; width: 280px; }
+  body.guest-mode #visitor .brand-link { flex: 0 0 146px; width: 146px; }
+  body.guest-mode #visitor .sitebar,
+  body.guest-mode #visitor .header-inside { min-height: 160px; }
 }
 @media (max-width: 640px) {
-  body.guest-mode #visitor .brand-link { flex: 0 0 auto; width: min(250px, 62vw); }
+  body.guest-mode #visitor .brand-link { flex: 0 0 min(136px, 35vw); width: min(136px, 35vw); }
   body.guest-mode #visitor .sitebar,
-  body.guest-mode #visitor .header-inside { min-height: 88px; }
+  body.guest-mode #visitor .header-inside { min-height: 148px; }
   body.guest-mode #visitor .hero-content { padding-bottom: 68px; }
   body.guest-mode #visitor .hero-real { background-size: 390px auto; background-position: right -140px top -60px; }
   body.guest-mode #visitor .hero-real::after { height: 13px; }
   body.guest-mode #visitor .hero-real + #program { padding-top: 64px; }
 }
 @media (max-width: 359px) {
-  body.guest-mode #visitor .brand-link { width: 210px; }
+  body.guest-mode #visitor .brand-link { flex-basis: 108px; width: 108px; }
 }
