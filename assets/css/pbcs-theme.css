@@ -358,8 +358,8 @@ body.guest-mode #visitor .brand-logo {
 body.guest-mode #visitor .hero-real {
   position: relative;
   isolation: isolate;
-  background-color: #272b2e;
-  background-image: radial-gradient(circle at 8% 30%, #393e42, #272b2e 59%, #1d2023);
+  background-color: #85898b;
+  background-image: linear-gradient(130deg, #949899, #85898b 58%, #7d8183);
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -372,16 +372,9 @@ body.guest-mode #visitor .instructor-zone::before {
   position: absolute;
   inset: 0;
   z-index: 0;
-  opacity: .64;
+  opacity: .35;
   pointer-events: none;
-  background-image:
-    url("../images/mapa-pas.svg"),
-    linear-gradient(90deg, transparent 0, #e1e5e50f 1px, transparent 2px),
-    linear-gradient(0deg, transparent 0, #e1e5e50c 1px, transparent 2px);
-  background-size: min(1200px, 100%) 390px, 88px 88px, 88px 88px;
-  background-position: center 12%, center, center;
-  background-repeat: no-repeat, repeat, repeat;
-  mask-image: linear-gradient(to bottom, transparent, #000 12%, #000 76%, transparent);
+  background: url("../images/pbcs-paper-grain.svg") 0 0 / 256px 256px repeat;
 }
 body.guest-mode #visitor .hero-real::after {
   content: "";
@@ -398,8 +391,25 @@ body.guest-mode #visitor .hero-content {
   z-index: 1;
   padding-bottom: 100px;
 }
-body.guest-mode #visitor .hero-text h1 .outline-red { color: #dce1e2; }
-body.guest-mode #visitor .hero-text p { color: #ced5d6; }
+body.guest-mode #visitor .hero-text,
+body.guest-mode #visitor .hero-text h1,
+body.guest-mode #visitor .hero-text h1 > span:first-child,
+body.guest-mode #visitor .hero-text h1 .outline-red { color: #111517; }
+body.guest-mode #visitor .hero-text p { color: #202729; }
+body.guest-mode #visitor .small-label,
+#visitor .sk-hero-organizer > span { color: #232a2d; }
+body.guest-mode #visitor .hero-actions .hero-secondary {
+  color: #111517;
+  border-color: #20272999;
+  background: #ffffff19;
+}
+body.guest-mode #visitor .hero-actions .hero-secondary:hover {
+  color: #111517;
+  border-color: #111517;
+  background: #ffffff38;
+}
+#visitor .sk-hero-organizer { border-top-color: #20272955; }
+#visitor .sk-hero-organizer a { border-color: #202729; }
 body.guest-mode #visitor .hero-photo-wrap {
   background: linear-gradient(145deg, #f9f8f5, #efeee9);
   border: 0;
@@ -417,34 +427,33 @@ body.guest-mode #visitor .hero-real + #program { padding-top: 85px; }
 body.guest-mode #visitor .instructor-zone {
   position: relative;
   overflow: hidden;
-  color: #f3f5f2;
-  background: linear-gradient(125deg, #1d2023, #303539 65%, #24282b) !important;
+  color: #111517;
+  background: linear-gradient(125deg, #7d8183, #8d9193 65%, #818688) !important;
   border: 0;
-  box-shadow: inset 0 1px #ffffff18, inset 0 -1px #0e101226;
+  box-shadow: inset 0 1px #ffffff4d, inset 0 -1px #11151726;
 }
-body.guest-mode #visitor .instructor-zone::before { opacity: .48; }
 body.guest-mode #visitor .instructor-zone .sk-inst-layout { position: relative; z-index: 1; }
-#visitor .instructor-zone .v2-kicker { color: #d3d9da; }
-body.guest-mode #visitor .instructor-zone .sk-inst-copy h2 { color: #fff !important; }
-body.guest-mode #visitor .instructor-zone .sk-inst-copy h2 span { color: #e5e9e9 !important; }
-body.guest-mode #visitor .instructor-zone .sk-inst-layout > .sk-inst-copy > p { color: #d5dddd !important; }
-body.guest-mode #visitor .instructor-zone .sk-inst-copy .sk-inst-lead { color: #fff !important; }
-#visitor .instructor-zone .sk-inst-who strong { color: #fff; }
+#visitor .instructor-zone .v2-kicker { color: #830013; }
+body.guest-mode #visitor .instructor-zone .sk-inst-copy h2,
+body.guest-mode #visitor .instructor-zone .sk-inst-copy h2 span { color: #111517 !important; }
+body.guest-mode #visitor .instructor-zone .sk-inst-layout > .sk-inst-copy > p,
+body.guest-mode #visitor .instructor-zone .sk-inst-copy .sk-inst-lead { color: #202729 !important; }
+#visitor .instructor-zone .sk-inst-who strong { color: #111517; }
 #visitor .instructor-zone .sk-inst-tags li {
-  color: #e8eded;
-  border-color: #e8eded55;
-  background: #ffffff0b;
+  color: #111517;
+  border-color: #11151752;
+  background: #ffffff26;
 }
 #visitor .instructor-zone .sk-inst-tags li::before { background: #c74452; }
 #visitor .instructor-zone .sk-inst-actions .button.secondary {
-  color: #fff;
-  border-color: #d4dcdda6;
-  background: #ffffff09;
+  color: #111517;
+  border-color: #1115179c;
+  background: #ffffff24;
 }
 #visitor .instructor-zone .sk-inst-actions .button.secondary:hover {
-  color: var(--pbcs-ink);
-  border-color: #fff;
-  background: #fff;
+  color: #111517;
+  border-color: #111517;
+  background: #ffffff75;
 }
 #visitor .instructor-zone .sk-inst-aside { color: var(--pbcs-ink); }
 #visitor .instructor-zone .sk-inst-aside p { color: var(--pbcs-muted); }
@@ -512,10 +521,6 @@ body.guest-mode #visitor .sk-topics {
   body.guest-mode #visitor .hero-real {
     background-size: cover;
     background-position: center;
-  }
-  body.guest-mode #visitor .hero-real::before,
-  body.guest-mode #visitor .instructor-zone::before {
-    background-size: 820px 267px, 88px 88px, 88px 88px;
   }
   body.guest-mode #visitor .sitebar::before { background-position: center 45%, center, center; }
   body.guest-mode #visitor .hero-real::after { height: 13px; }
