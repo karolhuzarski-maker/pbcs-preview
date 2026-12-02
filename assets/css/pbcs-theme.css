@@ -358,12 +358,15 @@ body.guest-mode #visitor .brand-logo {
 body.guest-mode #visitor .hero-real {
   position: relative;
   isolation: isolate;
-  background-color: #85898b;
-  background-image: linear-gradient(130deg, #949899, #85898b 58%, #7d8183);
+  background-color: #a4a8a9;
+  background-image:
+    radial-gradient(ellipse at 20% -18%, #ffffff55, transparent 55%),
+    linear-gradient(165deg, #c2c5c6, #a5a9aa 28%, #898d8f 53%, #b3b6b7 73%, #85898b);
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
   border-bottom: 0;
+  box-shadow: inset 0 1px #ffffff80, inset 0 -1px #11151726;
 }
 body.guest-mode #visitor .hero-real::before,
 body.guest-mode #visitor .instructor-zone::before {
@@ -395,7 +398,7 @@ body.guest-mode #visitor .hero-text,
 body.guest-mode #visitor .hero-text h1,
 body.guest-mode #visitor .hero-text h1 > span:first-child,
 body.guest-mode #visitor .hero-text h1 .outline-red { color: #111517; }
-body.guest-mode #visitor .hero-text p { color: #202729; }
+body.guest-mode #visitor .hero-text p { color: #111517; }
 body.guest-mode #visitor .small-label,
 #visitor .sk-hero-organizer > span { color: #232a2d; }
 body.guest-mode #visitor .hero-actions .hero-secondary {
@@ -428,16 +431,18 @@ body.guest-mode #visitor .instructor-zone {
   position: relative;
   overflow: hidden;
   color: #111517;
-  background: linear-gradient(125deg, #7d8183, #8d9193 65%, #818688) !important;
+  background:
+    radial-gradient(ellipse at 86% -12%, #ffffff45, transparent 55%),
+    linear-gradient(205deg, #c2c5c6, #a5a9aa 28%, #898d8f 53%, #b3b6b7 73%, #85898b) !important;
   border: 0;
-  box-shadow: inset 0 1px #ffffff4d, inset 0 -1px #11151726;
+  box-shadow: inset 0 1px #ffffff80, inset 0 -1px #11151726;
 }
 body.guest-mode #visitor .instructor-zone .sk-inst-layout { position: relative; z-index: 1; }
 #visitor .instructor-zone .v2-kicker { color: #830013; }
 body.guest-mode #visitor .instructor-zone .sk-inst-copy h2,
 body.guest-mode #visitor .instructor-zone .sk-inst-copy h2 span { color: #111517 !important; }
 body.guest-mode #visitor .instructor-zone .sk-inst-layout > .sk-inst-copy > p,
-body.guest-mode #visitor .instructor-zone .sk-inst-copy .sk-inst-lead { color: #202729 !important; }
+body.guest-mode #visitor .instructor-zone .sk-inst-copy .sk-inst-lead { color: #111517 !important; }
 #visitor .instructor-zone .sk-inst-who strong { color: #111517; }
 #visitor .instructor-zone .sk-inst-tags li {
   color: #111517;
