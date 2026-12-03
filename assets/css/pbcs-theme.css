@@ -552,3 +552,26 @@ body.guest-mode #visitor .sk-topics {
 @media (max-width: 359px) {
   body.guest-mode #visitor .brand-link { flex-basis: calc(100vw - 125px); width: calc(100vw - 125px); }
 }
+
+@media (max-width: 460px) {
+  body.guest-mode #visitor .header-inside {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 8px;
+  }
+  body.guest-mode #visitor .brand-link {
+    grid-column: 1;
+    grid-row: 1;
+    flex: none;
+    width: min(300px, calc(100vw - 150px));
+  }
+  body.guest-mode #visitor .mobile-menu-btn {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+    margin: 0;
+  }
+  body.guest-mode #visitor .mobile-panel-entry,
+  body.guest-mode #visitor .sitenav { grid-column: 1 / -1; }
+}
