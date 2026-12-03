@@ -376,19 +376,13 @@ body.guest-mode #visitor .brand-logo {
   object-fit: cover;
 }
 
-/* Cold metallic surfaces, field photography and controlled crimson accents. */
+/* Match the instructor portal's light camouflage canvas in both public feature sections. */
 body.guest-mode #visitor .hero-real {
   position: relative;
   isolation: isolate;
-  background-color: #a4a8a9;
-  background-image:
-    radial-gradient(ellipse at 20% -18%, #ffffff55, transparent 55%),
-    linear-gradient(165deg, #ccd0d1, #afb3b4 28%, #969a9c 53%, #bfc2c3 73%, #939799);
-  background-position: center;
-  background-size: cover;
-  background-repeat: no-repeat;
+  background: var(--pbcs-paper);
   border-bottom: 0;
-  box-shadow: inset 0 1px #ffffff80, inset 0 -1px #11151726;
+  box-shadow: none;
 }
 body.guest-mode #visitor .hero-real::before,
 body.guest-mode #visitor .instructor-zone::before {
@@ -397,12 +391,12 @@ body.guest-mode #visitor .instructor-zone::before {
   position: absolute;
   inset: 0;
   z-index: 0;
-  opacity: .33;
+  opacity: .18;
   pointer-events: none;
   background-image: url("../images/pbcs-camo-watermark.svg"), url("../images/pbcs-paper-grain.svg");
-  background-position: center, 0 0;
-  background-size: cover, 256px 256px;
-  background-repeat: no-repeat, repeat;
+  background-position: center top, 0 0;
+  background-size: 1440px 780px, 256px 256px;
+  background-repeat: repeat-y, repeat;
 }
 body.guest-mode #visitor .hero-real::after {
   content: "";
@@ -456,13 +450,10 @@ body.guest-mode #visitor .instructor-zone {
   position: relative;
   overflow: hidden;
   color: #111517;
-  background:
-    radial-gradient(ellipse at 86% -12%, #ffffff45, transparent 55%),
-    linear-gradient(205deg, #ccd0d1, #afb3b4 28%, #969a9c 53%, #bfc2c3 73%, #939799) !important;
+  background: var(--pbcs-paper) !important;
   border: 0;
-  box-shadow: inset 0 1px #ffffff80, inset 0 -1px #11151726;
+  box-shadow: none;
 }
-body.guest-mode #visitor .instructor-zone::before { transform: scaleX(-1); }
 body.guest-mode #visitor .instructor-zone .sk-inst-layout { position: relative; z-index: 1; }
 #visitor .instructor-zone .v2-kicker { color: #830013; }
 body.guest-mode #visitor .instructor-zone .sk-inst-copy h2,
