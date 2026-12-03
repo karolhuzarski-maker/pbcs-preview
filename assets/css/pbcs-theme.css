@@ -308,22 +308,22 @@ body.account-page {
   body.guest-mode #visitor .hero-content { padding-top: 30px; padding-bottom: 48px; }
 }
 
-/* The original circular PBCS emblem is the primary brand at every entry point. */
+/* The public header uses the rectangular composition of the original artwork. */
 body.guest-mode #visitor .sitebar { height: auto; }
 body.guest-mode #visitor .sitebar,
 body.guest-mode #visitor .header-inside { min-height: 184px; }
 body.guest-mode #visitor .brand-link {
-  flex: 0 0 174px;
-  width: 174px;
+  flex: 0 0 376px;
+  width: 376px;
   gap: 0;
 }
 body.guest-mode #visitor .brand-mark {
   display: block;
   width: 100%;
-  aspect-ratio: 1;
+  aspect-ratio: 45 / 17;
   overflow: hidden;
   border: 1px solid #ffffff42;
-  border-radius: 50%;
+  border-radius: 4px;
   box-shadow: 0 10px 24px #07111644;
 }
 body.guest-mode #visitor .brand-logo {
@@ -333,10 +333,11 @@ body.guest-mode #visitor .brand-logo {
   height: 100%;
   max-height: none;
   margin: 0;
-  border-radius: 50%;
-  object-fit: cover;
+  border-radius: 0;
+  object-fit: contain;
   filter: none;
 }
+body.guest-mode #visitor .sitenav { gap: 16px; }
 .sidebar { overflow-y: auto; }
 .sidebar .brand { padding-inline: 0; }
 .sidebar .portal-logo-frame {
@@ -520,14 +521,14 @@ body.guest-mode #visitor .sk-topics {
 
 /* Keep the emblem clear without crowding the navigation on narrow screens. */
 @media (min-width: 1001px) and (max-width: 1180px) {
-  body.guest-mode #visitor .brand-link { flex-basis: 158px; width: 158px; }
+  body.guest-mode #visitor .brand-link { flex-basis: 320px; width: 320px; }
   body.guest-mode #visitor .sitebar,
   body.guest-mode #visitor .header-inside { min-height: 170px; }
   #visitor .header-inside { gap: 18px; }
-  #visitor .sitenav { gap: 14px; }
+  body.guest-mode #visitor .sitenav { gap: 12px; }
 }
 @media (max-width: 1000px) {
-  body.guest-mode #visitor .brand-link { flex: 0 0 146px; width: 146px; }
+  body.guest-mode #visitor .brand-link { flex: 0 0 340px; width: 340px; }
   body.guest-mode #visitor .sitebar,
   body.guest-mode #visitor .header-inside { min-height: 160px; }
   body.guest-mode #visitor .sitenav.open {
@@ -536,7 +537,7 @@ body.guest-mode #visitor .sk-topics {
   }
 }
 @media (max-width: 640px) {
-  body.guest-mode #visitor .brand-link { flex: 0 0 min(136px, 35vw); width: min(136px, 35vw); }
+  body.guest-mode #visitor .brand-link { flex: 0 0 min(300px, calc(100vw - 135px)); width: min(300px, calc(100vw - 135px)); }
   body.guest-mode #visitor .sitebar,
   body.guest-mode #visitor .header-inside { min-height: 148px; }
   body.guest-mode #visitor .hero-content { padding-bottom: 68px; }
@@ -549,5 +550,5 @@ body.guest-mode #visitor .sk-topics {
   body.guest-mode #visitor .hero-real + #program { padding-top: 64px; }
 }
 @media (max-width: 359px) {
-  body.guest-mode #visitor .brand-link { flex-basis: 108px; width: 108px; }
+  body.guest-mode #visitor .brand-link { flex-basis: calc(100vw - 125px); width: calc(100vw - 125px); }
 }
