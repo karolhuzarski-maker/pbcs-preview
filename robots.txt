@@ -1,2 +1,8 @@
+User-agent: facebookexternalhit
+Allow: /$
+Allow: /?
+Allow: /assets/images/logo-pbcs.png
+Disallow: /
+
 User-agent: *
 Disallow: /
