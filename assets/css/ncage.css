@@ -1,0 +1,27 @@
+/* English NCAGE badge, matching the Polish programme page. */
+#visitor .sk-hero-organizer { flex-wrap: wrap; max-width: 100%; }
+#visitor .sk-hero-identities { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; max-width: 100%; }
+#visitor .sk-ncage-badge {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+  width: 140px;
+  padding: 5px 5px 7px;
+  border: 1px solid #e4e1dc;
+  border-radius: 3px;
+  background: #fff;
+  box-shadow: 0 2px 12px #0000000d;
+  font: inherit;
+  cursor: zoom-in;
+}
+#visitor .sk-ncage-badge:hover { border-color: #c9c6c0; box-shadow: 0 4px 16px #0000001c; }
+#visitor .sk-ncage-badge:focus-visible { outline: 2px solid #9a3034; outline-offset: 3px; }
+#visitor .sk-ncage-badge img { display: block; width: auto; height: 85px; max-width: 100%; object-fit: contain; }
+#visitor .sk-ncage-badge span { display: flex; flex-direction: column; align-items: center; gap: 2px; margin-top: 3px; color: #44474a; font-size: 10px; font-weight: 650; line-height: 1.25; text-align: center; }
+#visitor .sk-ncage-badge span small { font-size: 9px; font-weight: 650; }
+#visitor .sk-ncage-badge strong { font-weight: 850; }
+#visitor .sk-ncage-dialog { width: min(480px, calc(100vw - 28px)); }
+#visitor .sk-ncage-dialog img { width: auto; max-width: 100%; max-height: calc(100dvh - 152px); margin-inline: auto; object-fit: contain; }
+#visitor .sk-ncage-dialog p { margin: 11px 8px 7px; color: #4a5458; font-size: 12px; line-height: 1.5; text-align: center; }
