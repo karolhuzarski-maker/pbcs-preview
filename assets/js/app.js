@@ -567,12 +567,13 @@ function setPublicMenu(open) {
 function togglePublicMenu() {
   setPublicMenu(!document.getElementById('mainPublicNav')?.classList.contains('open'));
 }
-function showContact() {
+function showContact(dialogId = 'sk-contact-dialog') {
   closeModal();
   setPublicMenu(false);
-  const dialog = document.getElementById('sk-contact-dialog');
-  document.getElementById('sk-contact-status').textContent = '';
-  if (dialog && !dialog.open) dialog.showModal();
+  const dialog = document.getElementById(dialogId);
+  if (!dialog || dialog.open) return;
+  dialog.querySelector('[role="status"]').textContent = '';
+  dialog.showModal();
 }
 async function copyContactEmail(source = document.getElementById('sk-contact-email')) {
   const contact = source.closest('.sk-contact-item');
