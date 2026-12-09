@@ -15,7 +15,7 @@ const guestCards = [
   {name:'profile', icon:'♙', title:'My profile and ID', detail:'Instructor number and authorisation expiry.'},
   {name:'courses', icon:'▤', title:'My courses', detail:'Your training record.'},
   {name:'addCourse', icon:'＋', title:'Add course', detail:'Record course dates and participant counts.'},
-  {name:'materials', icon:'▥', title:'Materials', detail:'Instructor resources (in preparation).'},
+  {name:'materials', icon:'▥', title:'Materials', detail:'Working programme documents and future instructor resources.'},
   {name:'centres', icon:'⌂', title:'Training centres', detail:'Information for partner training centres.'}
 ];
 let current = 'home';
@@ -415,12 +415,14 @@ async function drawMyCourses() {
   }
 }
 
-// Programme documents are intentionally deferred for the English edition.
 function drawMaterials() {
   document.getElementById('view').innerHTML =
-    head('Instructor materials', 'English programme documents are in preparation.') +
-    '<section class="card"><h2>Resources coming later</h2>' +
-    '<p>The English preamble, programme card, training standard and instructor materials will be added after review.</p></section>';
+    head('Instructor materials', 'Programme documents are available as English working drafts.') +
+    '<section class="card"><h2>Programme documents · working drafts</h2>' +
+    '<p>These are the current English working versions. Instructor-specific materials are still in preparation.</p>' +
+    '<ul><li><a href="docs/read.html?doc=SK-01" target="_blank" rel="noopener noreferrer">SK-01 · Preamble</a></li>' +
+    '<li><a href="docs/read.html?doc=SK-02" target="_blank" rel="noopener noreferrer">SK-02 · Basic Course Programme</a></li>' +
+    '<li><a href="docs/read.html?doc=SK-03" target="_blank" rel="noopener noreferrer">SK-03 · Training Standard</a></li></ul></section>';
 }
 
 function drawConnectedPortal() {
