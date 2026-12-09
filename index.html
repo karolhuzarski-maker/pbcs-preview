@@ -23,7 +23,7 @@
 <meta property="og:image:height" content="1254"/>
 <meta name="twitter:card" content="summary_large_image"/>
 
-<link rel="stylesheet" href="assets/css/courses.css?v=20261123-course-edit"><link rel="stylesheet" href="assets/css/pbcs-theme.css?v=20261209-worldwide-centres"><link rel="stylesheet" href="assets/css/documents.css?v=20261209b"><link rel="stylesheet" href="assets/css/ncage.css?v=20261209"><link rel="stylesheet" href="assets/css/credential-previews.css?v=20261209">
+<link rel="stylesheet" href="assets/css/courses.css?v=20261123-course-edit"><link rel="stylesheet" href="assets/css/pbcs-theme.css?v=20261209-inline-email"><link rel="stylesheet" href="assets/css/documents.css?v=20261209b"><link rel="stylesheet" href="assets/css/ncage.css?v=20261209"><link rel="stylesheet" href="assets/css/credential-previews.css?v=20261209">
 
 </head><body id="top" class="guest-mode"><div id="visitor">
 <a class="skip-link" href="#start">Skip to content</a>
@@ -39,7 +39,7 @@
 <button class="mobile-panel-entry" aria-haspopup="dialog" aria-controls="sk-instructor-entry-dialog" onclick="demoEntry()" type="button"><span>Instructor portal</span><span class="switch-arrow" aria-hidden="true">→</span></button>
 <nav aria-label="Main navigation" class="sitenav" id="mainPublicNav"><a href="#program">PBCS course</a><a href="#instructor">Become an instructor</a><a href="#centres">Centres</a><a href="#dates">Dates</a>
 <div class="public-contact-controls">
-  <button class="sk-contact-nav" type="button" aria-haspopup="dialog" aria-controls="sk-contact-dialog" onclick="showContact()">Contact</button>
+  <a class="sk-contact-nav" href="#contact">Contact</a>
   <button class="public-site-switch" type="button" aria-label="Polish STOP KRWOTOKOM SYSTEM website (PL)" aria-haspopup="dialog" aria-controls="sk-public-site-dialog" onclick="document.getElementById('sk-public-site-dialog').showModal()">
     <img src="assets/images/flag-pl.png" width="96" height="60" alt=""/>
     <span>PL</span>
@@ -132,7 +132,17 @@
 </section>
 </div></section>
 <section class="v2-section instructor-zone" id="instructor"><div class="sitecontainer sk-inst-layout">
-<div class="sk-inst-copy"><div class="v2-kicker light">02 / INSTRUCTOR COURSE</div><h2>Become an instructor<br/><span>with PBCS.</span></h2><p class="sk-inst-lead">Run your own bleeding control courses. Teach to a shared standard, with training resources and an instructor portal.</p><p>The pathway includes 2–3 hours of online preparation, one in-person training day and an assessment of knowledge, practical skills and teaching.</p><p class="sk-inst-who"><strong>Who may apply?</strong> Qualified first aid responders (KPP in Poland), paramedics, physicians and nurses.</p><p class="sk-inst-authorization">After completing the instructor course and passing the assessment, approved instructors receive an International Instructor ID with a unique PBCS number and authorisation to run their own commercial courses under the programme.</p><p class="sk-inst-shortcut">Already teach for another organisation? An accelerated instructor pathway may be available.</p><div class="sk-inst-actions"><a class="button sk-inst-cta" href="mailto:stop@h-core.edu.pl?subject=PBCS%20instructor%20enquiry&amp;body=Hello%2C%0D%0AI%20would%20like%20to%20ask%20about%20becoming%20a%20PBCS%20instructor.%0D%0A%0D%0ACountry%3A%20%0D%0AProfessional%20background%3A%20%0D%0AInstructor%20qualification%20(if%20any)%3A%20">Ask about becoming an instructor</a><button class="button secondary sk-inst-shortcut-cta" type="button" aria-haspopup="dialog" aria-controls="sk-instructor-path-dialog" onclick="document.getElementById('sk-instructor-path-dialog').showModal()">Explore the accelerated pathway</button></div>
+<div class="sk-inst-copy"><div class="v2-kicker light">02 / INSTRUCTOR COURSE</div><h2>Become an instructor<br/><span>with PBCS.</span></h2><p class="sk-inst-lead">Run your own bleeding control courses. Teach to a shared standard, with training resources and an instructor portal.</p>
+  <div class="sk-contact-item sk-application-contact" role="group" aria-labelledby="sk-instructor-application-title">
+    <div>
+      <h3 id="sk-instructor-application-title">Apply to become an instructor</h3>
+      <span class="sk-email-address">stop@h-core.edu.pl</span>
+      <span class="sk-contact-status" role="status"></span>
+    </div>
+    <button class="sk-copy-email" type="button" onclick="copyContactEmail(this)">Copy email</button>
+  </div>
+  <p>The pathway includes 2–3 hours of online preparation, one in-person training day and an assessment of knowledge, practical skills and teaching.</p><p class="sk-inst-who"><strong>Who may apply?</strong> Qualified first aid responders (KPP in Poland), paramedics, physicians and nurses.</p><p class="sk-inst-authorization">After completing the instructor course and passing the assessment, approved instructors receive an International Instructor ID with a unique PBCS number and authorisation to run their own commercial courses under the programme.</p>
+  <p class="sk-inst-shortcut">Already teach for another organisation? An accelerated instructor pathway may be available.</p><div class="sk-inst-actions"><button class="button secondary sk-inst-shortcut-cta" type="button" aria-haspopup="dialog" aria-controls="sk-instructor-path-dialog" onclick="document.getElementById('sk-instructor-path-dialog').showModal()">Explore the accelerated pathway</button></div>
 <dialog class="sk-instructor-entry-dialog" id="sk-instructor-entry-dialog" aria-labelledby="sk-instructor-entry-title" onclick="if(event.target===this)this.close()"><h3 id="sk-instructor-entry-title">Open the instructor portal?</h3><div class="sk-instructor-entry-actions"><button class="button" type="button" onclick="this.closest('dialog').close();showPanel('home')">Yes, open the portal</button><button class="button secondary" type="button" onclick="this.closest('dialog').close()">Stay on this page</button></div></dialog>
 <dialog class="sk-instructor-path-dialog" id="sk-instructor-path-dialog" aria-labelledby="sk-instructor-path-title" onclick="if(event.target===this)this.close()"><form method="dialog"><button class="sk-instructor-path-close" type="submit" aria-label="Close accelerated pathway information">×</button></form><h3 id="sk-instructor-path-title">Accelerated instructor pathway</h3>
 <p>If you already hold an instructor qualification, you may apply for PBCS authorisation through an accelerated pathway.</p>
@@ -175,21 +185,16 @@
   <div class="v2-kicker">03 / LICENSED CENTRES</div>
   <h2>Bring PBCS training<br/><span>to your country.</span></h2>
   <p>We’re inviting instructors and training providers <strong>worldwide</strong> to open licensed PBCS centres. Your authorised instructors can run paid bleeding control courses in your community.</p>
-  <button class="button sk-centre-cta" type="button" aria-haspopup="dialog" aria-controls="sk-centre-dialog" onclick="showCentreInfo()">Become a licensed centre</button>
-</div>
-<dialog class="sk-centre-dialog" id="sk-centre-dialog" aria-labelledby="sk-centre-title" onclick="if(event.target===this)this.close()">
-  <div class="modal">
-    <div class="modal-head">
-      <h3 id="sk-centre-title">Open a licensed PBCS centre</h3>
-      <form method="dialog"><button class="close" type="submit" aria-label="Close centre licensing details">×</button></form>
+  <div class="sk-contact-item sk-application-contact" role="group" aria-labelledby="sk-centre-application-title">
+    <div>
+      <h3 id="sk-centre-application-title">Apply for a centre licence</h3>
+      <span class="sk-email-address">stop@h-core.edu.pl</span>
+      <span class="sk-contact-status" role="status"></span>
     </div>
-    <p><strong>Applications are open worldwide.</strong></p>
-    <p>Your authorised instructors can teach the PBCS basic course under your centre’s name and charge for training. Your centre can also offer PBCS instructor courses.</p>
-    <p>Your centre receives its own PBCS ID and can add its logo to course certificates alongside the PBCS mark.</p>
-    <a class="button sk-centre-cta" href="mailto:stop@h-core.edu.pl?subject=PBCS%20centre%20licence%20application&amp;body=Hello%2C%0D%0A%0D%0AI%20would%20like%20to%20apply%20for%20a%20PBCS%20centre%20licence.%0D%0A%0D%0AName%3A%20%0D%0ACountry%3A%20%0D%0ACentre%20or%20organisation%20(if%20applicable)%3A%20">Apply for a centre licence</a>
-    <small class="sk-centre-email">stop@h-core.edu.pl</small>
+    <button class="sk-copy-email" type="button" onclick="copyContactEmail(this)">Copy email</button>
   </div>
-</dialog>
+  <p>Licensed centres can offer PBCS basic and instructor courses under their own name. Each centre receives its own PBCS ID and can add its logo to course certificates alongside the PBCS mark.</p>
+</div>
 <div aria-label="Photos from actual training sessions" class="sk-centres-collage">
   <figure class="sk-centres-shot"><img alt="Instructor and participants practising bleeding control" decoding="async" loading="lazy" width="1448" height="1086" src="assets/images/cwiczenia-praktyczne-uczestnicy.webp"/></figure>
   <figure class="sk-centres-shot"><img alt="Tourniquet application practice on a training model" decoding="async" loading="lazy" src="assets/images/trening-opaska.webp"/></figure>
@@ -197,7 +202,7 @@
 </div>
 </div></section>
 <section class="v2-section sk-simple-dates" id="dates"><div class="sitecontainer sk-dates-layout">
-<div class="sk-dates-copy"><div class="v2-kicker">04 / COURSE DATES</div><h2>Dates<br/><span>to be confirmed.</span></h2><p>Course and instructor training dates will be posted here once confirmed. Contact the organiser for upcoming opportunities.</p><button class="button" type="button" onclick="showContact()">Ask about training ↗</button></div>
+<div class="sk-dates-copy"><div class="v2-kicker">04 / COURSE DATES</div><h2>Dates<br/><span>to be confirmed.</span></h2><p>Course and instructor training dates will be posted here once confirmed. Contact the organiser for upcoming opportunities.</p><a class="button" href="#contact">Ask about training</a></div>
 <figure class="sk-dates-photo"><img alt="Training limbs for bleeding control practice outdoors" decoding="async" loading="eager" width="1600" height="1200" src="assets/images/praktyka-trenazery-plener.webp"/><figcaption>Hands-on training outdoors</figcaption></figure>
 </div></section>
 <section class="v2-section sk-topics" id="knowledge" aria-labelledby="topics-title"><div class="sitecontainer">
@@ -210,7 +215,14 @@
 <details id="tactical-first-aid"><summary>Interested in tactical first aid?</summary><p>This page describes the PBCS civilian course and instructor pathway. For tactical first aid and specialised response training, see <a href="https://h-core.edu.pl/" target="_blank" rel="noopener noreferrer">H-CORE EDU’s full course offering ↗</a>.</p></details>
 <details><summary>Who is the course for?</summary><p>The bleeding control course also welcomes people without medical training. The portal is intended for authorised instructors. <a href="account.html">Go to the sign-in page.</a></p></details>
 </div></div></section>
-<footer class="footer-v2" id="contact"><div class="sitecontainer sk-footer"><div><strong>POLISH BLEED CONTROL SYSTEM</strong><p>A Polish standard for bleeding control. Practical training, instructor pathways and licensed centres.</p><div class="sk-footer-author"><span>Programme founder:</span><details><summary>Karol Huzarski</summary><p>Paramedic, Master of Public Health, Combat Lifesaver (CLS) instructor and founder of H-CORE EDU. His experience includes the Polish emergency medical services, Afghanistan and the OSCE mission in Ukraine.</p></details></div></div><div><button class="footer-panel-link" aria-haspopup="dialog" aria-controls="sk-instructor-entry-dialog" onclick="demoEntry()" type="button">Instructor portal ↗</button><div class="sk-footer-organizer"><span>Programme and authorisation</span><a class="sk-hcore-logo" href="https://h-core.edu.pl/" target="_blank" rel="noopener noreferrer" aria-label="H-CORE EDU — programme organiser (opens in a new tab)"><span class="sk-hcore-symbol"><img src="assets/images/h-core-edu-mark.svg" alt="" width="540" height="330" loading="lazy" decoding="async"/></span><strong>H-CORE <em>EDU</em></strong><small>CIVIL ORDER RESPONSE EMERGENCY</small></a></div><p>stop@h-core.edu.pl</p></div></div></footer>
+<footer class="footer-v2" id="contact" tabindex="-1"><div class="sitecontainer sk-footer"><div><strong>POLISH BLEED CONTROL SYSTEM</strong><p>A Polish standard for bleeding control. Practical training, instructor pathways and licensed centres.</p><div class="sk-footer-author"><span>Programme founder:</span><details><summary>Karol Huzarski</summary><p>Paramedic, Master of Public Health, Combat Lifesaver (CLS) instructor and founder of H-CORE EDU. His experience includes the Polish emergency medical services, Afghanistan and the OSCE mission in Ukraine.</p></details></div></div><div><button class="footer-panel-link" aria-haspopup="dialog" aria-controls="sk-instructor-entry-dialog" onclick="demoEntry()" type="button">Instructor portal ↗</button><div class="sk-footer-organizer"><span>Programme and authorisation</span><a class="sk-hcore-logo" href="https://h-core.edu.pl/" target="_blank" rel="noopener noreferrer" aria-label="H-CORE EDU — programme organiser (opens in a new tab)"><span class="sk-hcore-symbol"><img src="assets/images/h-core-edu-mark.svg" alt="" width="540" height="330" loading="lazy" decoding="async"/></span><strong>H-CORE <em>EDU</em></strong><small>CIVIL ORDER RESPONSE EMERGENCY</small></a></div><div class="sk-contact-item sk-footer-contact" role="group" aria-label="Contact the organiser">
+  <div class="sk-contact-email-row">
+    <span class="sk-email-address">stop@h-core.edu.pl</span>
+    <button class="sk-copy-email" type="button" onclick="copyContactEmail(this)">Copy email</button>
+  </div>
+  <span class="sk-contact-status" role="status"></span>
+  <a href="tel:+48512503640">+48 512 503 640</a>
+</div></div></div></footer>
 </div><div class="shell"><aside class="sidebar"><div class="brand" role="button" tabindex="0" aria-label="Go to dashboard" onclick="go('home')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();go('home')}"><span class="portal-logo-frame"><span class="portal-brand-mark"><img alt="POLISH BLEED CONTROL SYSTEM" class="private-logo" src="assets/images/logo-pbcs.webp" width="600" height="600" decoding="async"/></span></span><small>INSTRUCTOR PORTAL</small></div><nav id="nav"></nav><div class="side-bottom"><b>POLISH BLEED CONTROL SYSTEM</b><br/><button class="sk-contact-trigger" type="button" onclick="showContact()">Contact the organiser</button></div></aside><div class="main"><header class="topbar"><div class="path">POLISH BLEED CONTROL SYSTEM / <b id="crumb">Instructor dashboard</b></div><div class="inline-actions"><span class="pill visitor" id="portal-status">Signed out</span><div class="inline-actions" id="portal-controls"></div><button class="demo-switch" onclick="backPublic()" type="button">← Back to the public site</button></div></header><main><div id="view"></div></main></div></div><div class="modal-back" id="modal"><div class="modal" id="modalContent"></div></div>
-<dialog class="sk-contact-dialog" id="sk-contact-dialog" aria-labelledby="sk-contact-title" onclick="if(event.target===this)this.close()"><form method="dialog"><button class="sk-contact-close" type="submit" aria-label="Close contact">×</button></form><h2 id="sk-contact-title">Contact</h2><div class="sk-contact-item"><span class="sk-contact-label">E-mail</span><div class="sk-contact-email-row"><span id="sk-contact-email">stop@h-core.edu.pl</span><button type="button" onclick="copyContactEmail()">Copy</button></div><span class="sk-contact-status" id="sk-contact-status" role="status" aria-live="polite"></span></div><div class="sk-contact-item"><span class="sk-contact-label">Phone</span><a href="tel:+48512503640">+48 512 503 640</a></div></dialog>
-<script src="assets/js/portal-config.js?v=20261123-portal"></script><script src="assets/js/portal-auth.js?v=20261129-session-limit"></script><script src="assets/js/app.js?v=20261209-worldwide-centres"></script></body></html>
+<dialog class="sk-contact-dialog" id="sk-contact-dialog" aria-labelledby="sk-contact-title" onclick="if(event.target===this)this.close()"><form method="dialog"><button class="sk-contact-close" type="submit" aria-label="Close contact">×</button></form><h2 id="sk-contact-title">Contact</h2><div class="sk-contact-item"><span class="sk-contact-label">E-mail</span><div class="sk-contact-email-row"><span id="sk-contact-email" class="sk-email-address">stop@h-core.edu.pl</span><button type="button" onclick="copyContactEmail(this)">Copy</button></div><span class="sk-contact-status" id="sk-contact-status" role="status" aria-live="polite"></span></div><div class="sk-contact-item"><span class="sk-contact-label">Phone</span><a href="tel:+48512503640">+48 512 503 640</a></div></dialog>
+<script src="assets/js/portal-config.js?v=20261123-portal"></script><script src="assets/js/portal-auth.js?v=20261129-session-limit"></script><script src="assets/js/app.js?v=20261209-inline-email"></script></body></html>

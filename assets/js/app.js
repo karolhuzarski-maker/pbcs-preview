@@ -574,9 +574,10 @@ function showContact() {
   document.getElementById('sk-contact-status').textContent = '';
   if (dialog && !dialog.open) dialog.showModal();
 }
-async function copyContactEmail() {
-  const email = document.getElementById('sk-contact-email').textContent.trim();
-  const status = document.getElementById('sk-contact-status');
+async function copyContactEmail(source = document.getElementById('sk-contact-email')) {
+  const contact = source.closest('.sk-contact-item');
+  const email = contact.querySelector('.sk-email-address, #sk-contact-email').textContent.trim();
+  const status = contact.querySelector('[role="status"]');
   try {
     await navigator.clipboard.writeText(email);
     status.textContent = 'Email address copied.';
@@ -628,11 +629,6 @@ function syncRouteFromAddress() {
     setPortalMode(false);
   }
 }
-function showCentreInfo() {
-  const dialog = document.getElementById('sk-centre-dialog');
-  if (dialog && !dialog.open) dialog.showModal();
-}
-
 document.getElementById('modal').addEventListener('click', event => {
   if (event.target.id === 'modal') closeModal();
 });
