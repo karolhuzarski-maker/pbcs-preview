@@ -1,8 +1,11 @@
-User-agent: facebookexternalhit
-Allow: /$
-Allow: /?
-Allow: /assets/images/logo-pbcs.png
+User-agent: OAI-AdsBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
 Disallow: /
 
 User-agent: *
-Disallow: /
+Allow: /

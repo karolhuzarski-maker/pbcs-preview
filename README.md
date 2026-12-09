@@ -1,10 +1,10 @@
-# Polish Bleed Control System — website preview
+# Polish Bleed Control System — English website
 
-**[Open the live English website preview](https://karolhuzarski-maker.github.io/pbcs-preview/)**
+**[Open the live English website](https://polbleed-system.eu/)**
 
 This public repository contains the static PBCS website and instructor portal interface. The source and backend migrations remain in a separate private working repository.
 
-The instructor account system is not active in this preview. The English preamble, basic course programme and training standard are available as working drafts. Certificates and instructor materials are still in preparation. The site intentionally uses `noindex,nofollow` and `robots.txt` to avoid search indexing during review.
+The instructor account system is not active yet. The English preamble, basic course programme and training standard are available as working drafts, and the course certificate and instructor ID are shown as samples. Instructor enquiries go to stop@h-core.edu.pl. The public homepage permits search and ad crawlers, while the working document reader remains `noindex,nofollow`. `GPTBot` remains disallowed.
 
 ## Edit the English programme documents
 
