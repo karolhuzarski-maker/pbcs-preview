@@ -629,10 +629,8 @@ function syncRouteFromAddress() {
   }
 }
 function showCentreInfo() {
-  modal('PBCS licensed centres',
-    '<p>We are developing a network of four licensed centres across Poland and are inviting candidates to run them.</p>' +
-    '<p>Each centre has a clinical lead who is a paramedic and PBCS instructor. Approved centres receive their own identifier and may display their mark alongside the programme brand.</p>' +
-    '<p style="margin-top:14px"><button class="button secondary" type="button" onclick="showContact()">Ask about a centre licence</button></p>');
+  const dialog = document.getElementById('sk-centre-dialog');
+  if (dialog && !dialog.open) dialog.showModal();
 }
 
 document.getElementById('modal').addEventListener('click', event => {

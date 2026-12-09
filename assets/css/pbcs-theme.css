@@ -486,6 +486,31 @@ body.guest-mode #visitor .sk-centres {
 }
 #visitor .sk-centres-collage { filter: drop-shadow(0 15px 26px #11131520); }
 
+#visitor .sk-centre-cta {
+  min-height: 58px;
+  padding: 14px 28px;
+  font-size: 17px;
+  font-weight: 700;
+  text-align: center;
+}
+#visitor .sk-centre-dialog {
+  width: min(660px, calc(100% - 32px));
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 16px;
+  color: var(--pbcs-ink);
+}
+#visitor .sk-centre-dialog::backdrop { background: #06151bc4; }
+#visitor .sk-centre-dialog h3 { margin: 0; font-size: clamp(22px, 3vw, 28px); line-height: 1.2; }
+#visitor .sk-centre-dialog p { margin: 0 0 14px; color: var(--pbcs-muted); font-size: 16px; line-height: 1.55; }
+#visitor .sk-centre-dialog strong { color: var(--pbcs-ink); }
+#visitor .sk-centre-dialog .sk-centre-cta { width: 100%; margin-top: 6px; }
+#visitor .sk-centre-email { display: block; margin-top: 8px; color: var(--pbcs-muted); text-align: center; }
+@media (max-width: 640px) {
+  #visitor .sk-centres-copy .sk-centre-cta { width: 100%; }
+}
+
 body.guest-mode #visitor .sk-simple-dates {
   color: var(--pbcs-ink);
   background: #dce2e3 url("../images/pbcs-paper-grain.svg") 0 0 / 256px 256px repeat;
