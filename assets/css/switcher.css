@@ -173,3 +173,63 @@
     transition: none;
   }
 }
+
+/* Links between the public homepages. */
+#visitor .public-mobile-controls { display: none; }
+
+#visitor .public-contact-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#visitor .public-site-switch {
+  display: inline-flex;
+  flex: none;
+  min-width: 56px;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 6px;
+  border: 1px solid var(--sk-line);
+  border-radius: 5px;
+  background: transparent;
+  color: var(--sk-ink);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .04em;
+}
+
+html[lang="en"] #visitor .public-site-switch {
+  border-color: #b6bfc17a;
+  color: #e7e9e9;
+}
+
+#visitor .public-site-switch:hover {
+  background: rgba(127, 127, 127, .12);
+}
+
+#visitor .public-site-switch img {
+  display: block;
+  width: 20px;
+  height: auto;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, .18);
+}
+
+@media (max-width: 1000px) {
+  #visitor .header-inside > .brand-link {
+    max-width: calc(100% - 150px);
+  }
+  #visitor .public-mobile-controls {
+    display: flex;
+    flex: none;
+    align-items: center;
+    gap: 6px;
+    margin-left: auto;
+  }
+  #visitor .public-mobile-controls .mobile-menu-btn { margin-left: 0; }
+  #visitor .public-contact-controls { display: block; }
+  #visitor .sitenav .public-site-switch { display: none; }
+}

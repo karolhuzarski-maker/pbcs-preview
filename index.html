@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 
 <!-- POLISH BLEED CONTROL SYSTEM | strona publiczna i portal instruktora -->
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Bleeding control training and instructor course | POLISH BLEED CONTROL SYSTEM</title><meta name="description" content="Hands-on bleeding control training: direct pressure, tourniquets and wound packing. Explore the Polish Bleed Control System and its instructor pathway."/><meta name="theme-color" content="#111315"/><link rel="stylesheet" href="assets/css/style.css?v=20261123-sksdocs"><link rel="stylesheet" href="assets/css/public.css?v=20261201-punkt-kontrolny"><link rel="stylesheet" href="assets/css/switcher.css?v=20261123-switch1">
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Bleeding control training and instructor course | POLISH BLEED CONTROL SYSTEM</title><meta name="description" content="Hands-on bleeding control training: direct pressure, tourniquets and wound packing. Explore the Polish Bleed Control System and its instructor pathway."/><meta name="theme-color" content="#111315"/><link rel="stylesheet" href="assets/css/style.css?v=20261123-sksdocs"><link rel="stylesheet" href="assets/css/public.css?v=20261201-punkt-kontrolny"><link rel="stylesheet" href="assets/css/switcher.css?v=20261209-site-links">
 
 
 
@@ -28,10 +28,31 @@
 <a class="skip-link" href="#start">Skip to content</a>
 <header class="sitebar"><div class="sitecontainer header-inside">
 <a aria-label="Polish Bleed Control System, home" class="brand-link" href="#start"><span class="brand-mark"><img alt="PBCS — Polish Bleed Control System" class="brand-logo" src="assets/images/logo-pbcs.webp" width="600" height="600" decoding="async" fetchpriority="high"/></span></a>
-<button class="mobile-menu-btn" onclick="togglePublicMenu()" type="button" aria-expanded="false" aria-controls="mainPublicNav"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button>
+<div class="public-mobile-controls">
+  <button class="mobile-menu-btn" onclick="togglePublicMenu()" type="button" aria-expanded="false" aria-controls="mainPublicNav"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button>
+  <button class="public-site-switch" type="button" aria-label="Polish STOP KRWOTOKOM SYSTEM website (PL)" aria-haspopup="dialog" aria-controls="sk-public-site-dialog" onclick="document.getElementById('sk-public-site-dialog').showModal()">
+    <img src="assets/images/flag-pl.png" width="96" height="60" alt=""/>
+    <span>PL</span>
+  </button>
+</div>
 <button class="mobile-panel-entry" aria-haspopup="dialog" aria-controls="sk-instructor-entry-dialog" onclick="demoEntry()" type="button"><span>Instructor portal</span><span class="switch-arrow" aria-hidden="true">→</span></button>
-<nav aria-label="Main navigation" class="sitenav" id="mainPublicNav"><a href="#program">PBCS course</a><a href="#instructor">Become an instructor</a><a href="#centres">Centres</a><a href="#dates">Dates</a><button class="sk-contact-nav" type="button" aria-haspopup="dialog" aria-controls="sk-contact-dialog" onclick="showContact()">Contact</button><button class="panel-btn" aria-haspopup="dialog" aria-controls="sk-instructor-entry-dialog" onclick="demoEntry()" type="button">Instructor portal ↗</button></nav>
+<nav aria-label="Main navigation" class="sitenav" id="mainPublicNav"><a href="#program">PBCS course</a><a href="#instructor">Become an instructor</a><a href="#centres">Centres</a><a href="#dates">Dates</a>
+<div class="public-contact-controls">
+  <button class="sk-contact-nav" type="button" aria-haspopup="dialog" aria-controls="sk-contact-dialog" onclick="showContact()">Contact</button>
+  <button class="public-site-switch" type="button" aria-label="Polish STOP KRWOTOKOM SYSTEM website (PL)" aria-haspopup="dialog" aria-controls="sk-public-site-dialog" onclick="document.getElementById('sk-public-site-dialog').showModal()">
+    <img src="assets/images/flag-pl.png" width="96" height="60" alt=""/>
+    <span>PL</span>
+  </button>
+</div>
+<button class="panel-btn" aria-haspopup="dialog" aria-controls="sk-instructor-entry-dialog" onclick="demoEntry()" type="button">Instructor portal ↗</button></nav>
 </div></header>
+<dialog class="sk-instructor-entry-dialog" id="sk-public-site-dialog" lang="pl" aria-labelledby="sk-public-site-title" onclick="if(event.target===this)this.close()">
+  <h3 id="sk-public-site-title">Otworzyć polską stronę STOP KRWOTOKOM SYSTEM?</h3>
+  <div class="sk-instructor-entry-actions">
+    <a class="button" href="https://stopkrwotokom-system.pl/" target="_blank" rel="noopener" onclick="this.closest('dialog').close()">Otwórz w nowej karcie</a>
+    <button class="button secondary" type="button" autofocus onclick="this.closest('dialog').close()">Anuluj</button>
+  </div>
+</dialog>
 <div class="proof-band"><div class="sitecontainer proof-inner"><div><strong>01</strong><span>Recognise<br/>bleeding</span></div><div><strong>02</strong><span>Apply<br/>effective pressure</span></div><div><strong>03</strong><span>Use suitable<br/>equipment</span></div><div><strong>04</strong><span>Act even<br/>without a kit</span></div></div></div>
 <section aria-label="About the programme" class="hero-real" id="start" tabindex="-1"><div class="sitecontainer hero-content"><div class="hero-text">
 <div class="small-label"><span class="dot-red"></span> FOR THE PUBLIC AND INSTRUCTORS</div>
