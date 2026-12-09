@@ -23,7 +23,7 @@
 <meta property="og:image:height" content="1254"/>
 <meta name="twitter:card" content="summary_large_image"/>
 
-<link rel="stylesheet" href="assets/css/courses.css?v=20261123-course-edit"><link rel="stylesheet" href="assets/css/pbcs-theme.css?v=20261203-round21"><link rel="stylesheet" href="assets/css/documents.css?v=20261209b"><link rel="stylesheet" href="assets/css/ncage.css?v=20261209">
+<link rel="stylesheet" href="assets/css/courses.css?v=20261123-course-edit"><link rel="stylesheet" href="assets/css/pbcs-theme.css?v=20261203-round21"><link rel="stylesheet" href="assets/css/documents.css?v=20261209b"><link rel="stylesheet" href="assets/css/ncage.css?v=20261209"><link rel="stylesheet" href="assets/css/credential-previews.css?v=20261209">
 
 </head><body class="guest-mode"><div id="visitor">
 <a class="skip-link" href="#start">Skip to content</a>
@@ -117,10 +117,22 @@
 <div class="card-bottom"><span>PRACTICAL SCENARIOS</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 5 7 7-7 7"/></svg></div>
 </article>
 </div>
-
+<section id="certificates" class="sk-certificate-gallery" aria-label="English course certificate preview">
+  <figure class="sk-certificate-preview">
+    <button class="sk-certificate-trigger" type="button" aria-haspopup="dialog" aria-controls="sk-certificate-dialog-en" aria-label="Enlarge the English course certificate" onclick="document.getElementById('sk-certificate-dialog-en').showModal()">
+      <img src="assets/images/certyfikat-uczestnictwa-pbcs-en-ncage-gray.png" width="1654" height="1166" loading="lazy" decoding="async" alt="English Polish Bleed Control System course certificate sample"/>
+    </button>
+    <figcaption><strong>International course certificate</strong><small>English</small></figcaption>
+  </figure>
+  <p class="sk-certificate-hint">Select the certificate to enlarge.</p>
+  <dialog class="sk-certificate-dialog" id="sk-certificate-dialog-en" aria-label="English course certificate enlarged preview" onclick="if(event.target===this)this.close()">
+    <form method="dialog"><button class="sk-certificate-close" type="submit">Close ×</button></form>
+    <img src="assets/images/certyfikat-uczestnictwa-pbcs-en-ncage-gray.png" width="1654" height="1166" loading="lazy" decoding="async" alt="Enlarged English Polish Bleed Control System course certificate sample"/>
+  </dialog>
+</section>
 </div></section>
 <section class="v2-section instructor-zone" id="instructor"><div class="sitecontainer sk-inst-layout">
-<div class="sk-inst-copy"><div class="v2-kicker light">02 / INSTRUCTOR COURSE</div><h2>Become an instructor<br/><span>with PBCS.</span></h2><p class="sk-inst-lead">Run your own bleeding control courses. Teach to a shared standard, with training resources and an instructor portal.</p><p>The pathway includes 2–3 hours of online preparation, one in-person training day and an assessment of knowledge, practical skills and teaching.</p><p class="sk-inst-who"><strong>Who may apply?</strong> Qualified first aid responders (KPP in Poland), paramedics, physicians and nurses.</p><p class="sk-inst-authorization">After completing the instructor course and passing the assessment, approved instructors receive a unique PBCS number and authorisation to run their own commercial courses under the programme.</p><p class="sk-inst-shortcut">Already teach for another organisation? An accelerated instructor pathway may be available.</p><div class="sk-inst-actions"><button class="button sk-inst-cta" type="button" aria-haspopup="dialog" aria-controls="sk-instructor-entry-dialog" onclick="demoEntry()">I want to teach</button><button class="button secondary sk-inst-shortcut-cta" type="button" aria-haspopup="dialog" aria-controls="sk-instructor-path-dialog" onclick="document.getElementById('sk-instructor-path-dialog').showModal()">Explore the accelerated pathway</button></div>
+<div class="sk-inst-copy"><div class="v2-kicker light">02 / INSTRUCTOR COURSE</div><h2>Become an instructor<br/><span>with PBCS.</span></h2><p class="sk-inst-lead">Run your own bleeding control courses. Teach to a shared standard, with training resources and an instructor portal.</p><p>The pathway includes 2–3 hours of online preparation, one in-person training day and an assessment of knowledge, practical skills and teaching.</p><p class="sk-inst-who"><strong>Who may apply?</strong> Qualified first aid responders (KPP in Poland), paramedics, physicians and nurses.</p><p class="sk-inst-authorization">After completing the instructor course and passing the assessment, approved instructors receive an International Instructor ID with a unique PBCS number and authorisation to run their own commercial courses under the programme.</p><p class="sk-inst-shortcut">Already teach for another organisation? An accelerated instructor pathway may be available.</p><div class="sk-inst-actions"><button class="button sk-inst-cta" type="button" aria-haspopup="dialog" aria-controls="sk-instructor-entry-dialog" onclick="demoEntry()">I want to teach</button><button class="button secondary sk-inst-shortcut-cta" type="button" aria-haspopup="dialog" aria-controls="sk-instructor-path-dialog" onclick="document.getElementById('sk-instructor-path-dialog').showModal()">Explore the accelerated pathway</button></div>
 <dialog class="sk-instructor-entry-dialog" id="sk-instructor-entry-dialog" aria-labelledby="sk-instructor-entry-title" onclick="if(event.target===this)this.close()"><h3 id="sk-instructor-entry-title">Open the instructor portal?</h3><div class="sk-instructor-entry-actions"><button class="button" type="button" onclick="this.closest('dialog').close();showPanel('home')">Yes, open the portal</button><button class="button secondary" type="button" onclick="this.closest('dialog').close()">Stay on this page</button></div></dialog>
 <dialog class="sk-instructor-path-dialog" id="sk-instructor-path-dialog" aria-labelledby="sk-instructor-path-title" onclick="if(event.target===this)this.close()"><form method="dialog"><button class="sk-instructor-path-close" type="submit" aria-label="Close accelerated pathway information">×</button></form><h3 id="sk-instructor-path-title">Accelerated instructor pathway</h3>
 <p>If you already hold an instructor qualification, you may apply for PBCS authorisation through an accelerated pathway.</p>
@@ -142,7 +154,17 @@
 </ul>
 <p>The assessment covers direct pressure, wound packing and correct tourniquet application.</p>
 <p><strong>Each applicant must pass an online knowledge test on the current PBCS standard once that standard is released.</strong></p></dialog>
-<div class="sk-inst-tools"><ul class="sk-inst-tags" aria-label="Instructor programme resources"><li>Training updates</li><li>Instructor portal</li><li>Resources in preparation</li></ul></div>
+<div class="sk-inst-tools" aria-label="International Instructor ID preview">
+  <div class="sk-id-pair-heading"><strong>INSTRUCTOR ID</strong><span>Select to enlarge</span></div>
+  <div class="sk-id-pair">
+    <figure class="sk-instructor-id">
+      <figcaption><strong>INTERNATIONAL · EN</strong><small>POLISH BLEED CONTROL SYSTEM</small></figcaption>
+      <button class="sk-instructor-trigger" type="button" aria-haspopup="dialog" aria-controls="sk-instructor-dialog-en" aria-label="Enlarge the International Instructor ID" onclick="document.getElementById('sk-instructor-dialog-en').showModal()"><img src="assets/images/legitymacja-instruktora-miedzynarodowa.png" width="1053" height="1494" loading="lazy" decoding="async" alt="Sample International Instructor ID for Polish Bleed Control System"/></button>
+    </figure>
+  </div>
+  <ul class="sk-inst-tags" aria-label="Instructor programme resources"><li>Training updates</li><li>Instructor portal</li><li>Certificates</li></ul>
+</div>
+<dialog class="sk-certificate-dialog sk-instructor-dialog" id="sk-instructor-dialog-en" aria-label="International Instructor ID enlarged preview" onclick="if(event.target===this)this.close()"><form method="dialog"><button class="sk-certificate-close" type="submit">Close ×</button></form><img src="assets/images/legitymacja-instruktora-miedzynarodowa.png" width="1053" height="1494" loading="lazy" decoding="async" alt="Enlarged sample International Instructor ID for Polish Bleed Control System"/></dialog>
 
 <button class="sk-control-point" type="button" aria-haspopup="dialog" aria-controls="sk-control-point-dialog" onclick="document.getElementById('sk-control-point-dialog').showModal()"><span class="sk-control-point-label">FOR INSTRUCTORS</span><span class="sk-control-point-row"><strong>Training Quality Review</strong><span>See details</span></span></button>
 <dialog class="sk-instructor-path-dialog sk-control-point-dialog" id="sk-control-point-dialog" aria-labelledby="sk-control-point-title" onclick="if(event.target===this)this.close()"><form method="dialog"><button class="sk-instructor-path-close" type="submit" aria-label="Close Training Quality Review information">×</button></form><h3 id="sk-control-point-title">Training Quality Review</h3><p>Quality review continues after instructor authorisation. Each month, the Training Quality Review will share selected research, recommendations and updates on bleeding control with a short instructor commentary.</p><p>Authorised PBCS instructors are expected to read these updates and incorporate applicable changes into their courses, keeping training aligned with current evidence and the programme standard.</p></dialog></div>
