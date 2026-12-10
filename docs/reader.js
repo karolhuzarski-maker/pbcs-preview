@@ -1,8 +1,7 @@
 /* The public documents are plain Markdown files in this repository. */
 const documents = Object.freeze({
   'SK-01': { title: 'Preamble', file: 'SK-01 Preamble EN.md' },
-  'SK-02': { title: 'Basic Course Programme', file: 'SK-02 Basic Course Programme EN.md' },
-  'SK-03': { title: 'Training Standard', file: 'SK-03 Training Standard EN.md' }
+  'SK-02': { title: 'Basic Course Programme', file: 'SK-02 Basic Course Programme EN.md' }
 });
 
 function appendInline(element, value) {
@@ -95,6 +94,10 @@ function renderMarkdown(source, container) {
 
 async function loadDocument() {
   const code = new URLSearchParams(window.location.search).get('doc');
+  if (code === 'SK-03') {
+    window.location.replace('../#panel/materials');
+    return;
+  }
   const selected = Object.hasOwn(documents, code) ? documents[code] : null;
   const status = document.getElementById('document-status');
   if (!selected) {

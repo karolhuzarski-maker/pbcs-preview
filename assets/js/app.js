@@ -15,7 +15,7 @@ const guestCards = [
   {name:'profile', icon:'♙', title:'My profile and ID', detail:'Instructor number and authorisation expiry.'},
   {name:'courses', icon:'▤', title:'My courses', detail:'Your training record.'},
   {name:'addCourse', icon:'＋', title:'Add course', detail:'Record course dates and participant counts.'},
-  {name:'materials', icon:'▥', title:'Materials', detail:'Working programme documents and future instructor resources.'},
+  {name:'materials', icon:'▥', title:'Materials', detail:'SK-03 Training Standard and programme documents.'},
   {name:'centres', icon:'⌂', title:'Training centres', detail:'Information for partner training centres.'}
 ];
 let current = 'home';
@@ -75,6 +75,7 @@ function guestTeaser(item) {
 
 function drawGuest() {
   const v = document.getElementById('view');
+  if (current === 'materials') return drawMaterials(getAuthState());
   if (current === 'central') {
     v.innerHTML = head('PBCS administration', 'System administration.') +
       '<section class="card" style="max-width:760px"><h2>Administrator access</h2>' +
@@ -415,14 +416,72 @@ async function drawMyCourses() {
   }
 }
 
-function drawMaterials() {
-  document.getElementById('view').innerHTML =
-    head('Instructor materials', 'Programme documents are available as English working drafts.') +
-    '<section class="card"><h2>Programme documents · working drafts</h2>' +
-    '<p>These are the current English working versions. Instructor-specific materials are still in preparation.</p>' +
+const trainingStandardFile = 'PBCS-03_Training_Standard_EN.pdf';
+
+function drawMaterials(state) {
+  const view = document.getElementById('view');
+  const mayRead = state.mode === 'active' || state.isAdmin === true;
+  let access = '<p>Active instructor authorisation is required to open this document.</p>';
+  if (mayRead) {
+    access = '<button type="button" class="button" id="open-training-standard">Open training standard (PDF)</button>';
+  } else if (state.mode === 'disabled') {
+    access = '<p>This document will be available to authorised instructors when English portal accounts open.</p>';
+  } else if (!isSignedIn(state)) {
+    access = '<a class="button" href="account.html">Sign in to read the standard</a>';
+  }
+  const publish = state.isAdmin === true ?
+    '<details><summary>Publish the training standard</summary>' +
+    '<form id="publish-training-standard"><label>Training Standard PDF <input type="file" name="standard" accept=".pdf,application/pdf" required></label> ' +
+    '<button class="button secondary" type="submit">Publish PDF</button></form></details>' : '';
+  view.innerHTML = head('Instructor materials', '') +
+    '<section class="card"><div class="eyebrow">SK-03 / ENGLISH WORKING DRAFT</div>' +
+    '<h2>Training Standard</h2><p>Teaching methods, practical exercises and assessment.</p>' +
+    '<div class="inline-actions" style="margin-top:16px">' + access + '</div>' + publish +
+    '<p id="training-standard-status" role="status"></p></section>' +
+    (isSignedIn(state) ? '<section class="card"><h2>Public programme documents</h2>' +
     '<ul><li><a href="docs/read.html?doc=SK-01" target="_blank" rel="noopener noreferrer">SK-01 · Preamble</a></li>' +
-    '<li><a href="docs/read.html?doc=SK-02" target="_blank" rel="noopener noreferrer">SK-02 · Basic Course Programme</a></li>' +
-    '<li><a href="docs/read.html?doc=SK-03" target="_blank" rel="noopener noreferrer">SK-03 · Training Standard</a></li></ul></section>';
+    '<li><a href="docs/read.html?doc=SK-02" target="_blank" rel="noopener noreferrer">SK-02 · Basic Course Programme</a></li></ul></section>' : '');
+  view.querySelector('#open-training-standard')?.addEventListener('click', openTrainingStandard);
+  view.querySelector('#publish-training-standard')?.addEventListener('submit', publishTrainingStandard);
+}
+
+async function openTrainingStandard(event) {
+  const button = event.currentTarget;
+  const status = document.getElementById('training-standard-status');
+  button.disabled = true;
+  status.textContent = 'Opening the training standard…';
+  try {
+    const url = await window.SKAuth.getInstructorMaterialUrl(trainingStandardFile);
+    if (button.isConnected) window.location.assign(url);
+  } catch {
+    status.textContent = 'The PDF is unavailable. Try again or contact the programme organiser.';
+  } finally {
+    button.disabled = false;
+  }
+}
+
+async function publishTrainingStandard(event) {
+  event.preventDefault();
+  const form = event.currentTarget;
+  const file = form.elements.standard.files[0];
+  if (!file) return;
+  const button = form.querySelector('button');
+  const status = document.getElementById('training-standard-status');
+  button.disabled = true;
+  status.textContent = 'Publishing the PDF…';
+  try {
+    if (await file.slice(0, 5).text() !== '%PDF-') {
+      status.textContent = 'Choose a PDF file.';
+      return;
+    }
+    await window.SKAuth.uploadInstructorMaterials([new File([file], trainingStandardFile, {type:file.type})]);
+    form.reset();
+    status.textContent = 'The training standard is available to authorised instructors.';
+  } catch (error) {
+    status.textContent = error.message || 'The PDF could not be published.';
+  } finally {
+    button.disabled = false;
+  }
 }
 
 function drawConnectedPortal() {

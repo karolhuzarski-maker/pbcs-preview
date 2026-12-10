@@ -8,7 +8,7 @@
 #visitor .pbcs-documents-intro h2 { margin: 0 0 7px; color: #202526; font-size: clamp(24px, 3vw, 35px); letter-spacing: -.03em; }
 #visitor .pbcs-documents-intro p { margin: 0; max-width: 430px; color: #535b5c; font-size: 13px; line-height: 1.55; }
 #visitor .pbcs-documents .v2-kicker { color: #993135; margin: 0 0 7px; }
-#visitor .pbcs-documents-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+#visitor .pbcs-documents-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
 #visitor .pbcs-document-card { display: flex; flex-direction: column; min-height: 171px; padding: 20px 21px; border: 1px solid #d5d7d4; border-top: 4px solid #9c3437; background: #fff; color: #202526; text-decoration: none; transition: border-color .2s, transform .2s, box-shadow .2s; }
 #visitor .pbcs-document-card:hover { border-color: #9c3437; box-shadow: 0 10px 24px #12191b1c; transform: translateY(-2px); }
 #visitor .pbcs-document-card:focus-visible { outline: 3px solid #9c3437; outline-offset: 3px; }
