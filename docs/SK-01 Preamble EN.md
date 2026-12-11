@@ -9,6 +9,8 @@ Polish Bleed Control System (PBCS)
 **Programme:** STOP KRWOTOKOM 1.0  
 **System owner:** H-CORE EDU
 
+**K9 programme update:** 11 December 2026
+
 Severe bleeding can become an immediate threat to life. In such emergencies, the first few minutes matter.
 
 Before professional help arrives, a bystander, colleague or family member is often the person closest to the casualty. Their actions can begin to control the bleeding before an emergency medical team reaches the scene.
@@ -41,6 +43,8 @@ The system aims to establish a lasting Polish standard for teaching bleeding con
 - certification;
 - records of courses delivered; and
 - continuing updates informed by evidence and teaching experience.
+
+A K9 module on bleeding control in dogs is planned as a required practical component of the instructor course.
 
 At the centre of the system is the person beside the casualty. When that person can recognise dangerous bleeding, begin the right action and check whether it has worked, life-saving care can begin before professional responders arrive.
 

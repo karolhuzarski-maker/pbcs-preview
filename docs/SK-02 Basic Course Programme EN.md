@@ -9,6 +9,8 @@ Polish Bleed Control System (PBCS)
 **Programme:** STOP KRWOTOKOM 1.0  
 **System owner:** H-CORE EDU
 
+**K9 programme update:** 11 December 2026
+
 ## 1. Programme name
 
 **STOP KRWOTOKOM.** The basic course within STOP KRWOTOKOM SYSTEM, known in English as the Polish Bleed Control System (PBCS).
@@ -129,3 +131,7 @@ A formal examination forms part of instructor training and certification, not ba
 ## 12. Course delivery standard
 
 SK-03, **Training Standard**, sets out the detailed requirements for teaching techniques, organising practice and maintaining course quality.
+
+## 13. Development of the instructor course - K9 module
+
+A required K9 module on bleeding control in dogs is planned for the instructor course. It will cover safety, selection of techniques and equipment, practical exercises and checking effectiveness. The detailed lesson plan, duration and assessment criteria will be established before the module launches.
