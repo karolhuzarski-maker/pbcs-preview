@@ -4,7 +4,7 @@
 Polish Bleed Control System (PBCS)
 
 **Document:** SK-02, system documentation  
-**Version:** 0.9, English working revision dated 3 December 2026  
+**Version:** 0.9, English working draft, revised 12 December 2026  
 **Polish source dated:** 23 November 2026  
 **Programme:** STOP KRWOTOKOM 1.0  
 **System owner:** H-CORE EDU
@@ -57,9 +57,11 @@ The standard course lasts **3-4 hours**. The precise duration may vary with grou
 
 The course is delivered in person and is primarily practical. Each key skill follows the same learning cycle:
 
-> **EXPLAIN -> DEMONSTRATE -> PRACTISE -> CORRECT -> PERFORM CORRECTLY**
+> **EXPLAIN → DEMONSTRATE → PRACTISE → CORRECT → PERFORM CORRECTLY**
 
 ## 8. Course content
+
+The instructor also explains how helping a child differs from helping an adult.
 
 ### Module 1. Recognising an emergency
 
@@ -132,6 +134,6 @@ A formal examination forms part of instructor training and certification, not ba
 
 SK-03, **Training Standard**, sets out the detailed requirements for teaching techniques, organising practice and maintaining course quality.
 
-## 13. Development of the instructor course - K9 module
+## 13. Planned K9 module for instructors
 
-A required K9 module on bleeding control in dogs is planned for the instructor course. It will cover safety, selection of techniques and equipment, practical exercises and checking effectiveness. The detailed lesson plan, duration and assessment criteria will be established before the module launches.
+We are developing a K9 module on bleeding control in dogs. Once introduced, it will be a compulsory part of practical training on the instructor course. It will cover safety, selection of techniques and equipment, practical exercises and checking effectiveness. The detailed lesson plan, duration and assessment criteria will be established before the module launches.
