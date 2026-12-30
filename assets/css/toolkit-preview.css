@@ -1,0 +1,71 @@
+/* Read-only previews. No account or authentication controls. */
+#visitor .sk-inst-aside .toolkit-teaser {
+  display:block;
+  padding-top:18px;
+  margin-top:22px;
+  border-top:1px solid #dce1e6;
+  color:#17232e;
+  text-decoration:none;
+}
+#visitor .sk-inst-aside .toolkit-teaser strong {
+  display:block;
+  font-size:17px;
+  line-height:1.35;
+  letter-spacing:-.02em;
+}
+#visitor .sk-inst-aside .toolkit-teaser small {
+  display:block;
+  margin:7px 0;
+  color:#51616d;
+  font-size:13px;
+  line-height:1.5;
+}
+#visitor .sk-inst-aside .toolkit-teaser span {
+  color:#94001a;
+  font-size:13px;
+  font-weight:700;
+}
+#visitor .sk-inst-aside .toolkit-teaser:hover span {text-decoration:underline}
+#nav .preview-tag {
+  margin-left:auto;
+  font-size:10px;
+  font-weight:600;
+  color:inherit;
+  border:1px solid currentColor;
+  border-radius:5px;
+  padding:2px 4px;
+  line-height:1.3;
+}
+#nav .nav-item.is-preview {white-space:normal}
+#nav .is-preview .nav-label {white-space:normal;line-height:1.3}
+#view .toolkit-invite {
+  background:#24292d;
+  color:#fff;
+  display:flex;
+  align-items:center;
+  text-align:left;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:15px;
+  padding:21px 23px;
+  width:100%;
+  border:none;
+  border-radius:14px;
+  cursor:pointer;
+  margin:0 0 20px;
+}
+#view .toolkit-invite:hover {background:#32383d}
+#view .toolkit-invite strong {display:block;font-size:19px;letter-spacing:-.02em}
+#view .toolkit-invite small {display:block;font-weight:400;font-size:13px;line-height:1.5;color:#e3e7ea;margin-top:6px}
+#view .toolkit-invite .preview-cta {background:white;color:#94001a;padding:12px 17px;font-size:13px;font-weight:700;border-radius:8px}
+#view .toolkit-frame {width:100%;height:970px;display:block;border:0;border-radius:15px}
+#view .listing-example {max-width:620px}
+#view .listing-example p {margin:9px 0;line-height:1.55}
+#view .listing-example h2 {margin-top:12px}
+#view .listing-example .eyebrow {color:#92001b}
+@media (max-width:940px) {#view .toolkit-frame {height:1550px}}
+@media (max-width:600px) {
+  #view .toolkit-invite {padding:18px}
+  #view .toolkit-invite .preview-cta {width:100%;text-align:center}
+  #view:has(.toolkit-frame) {margin-inline:-10px}
+}
