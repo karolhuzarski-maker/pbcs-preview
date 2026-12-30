@@ -6,8 +6,10 @@ const tabs = [
   ['Dashboard', '▦', 'home'],
   ['My courses', '▤', 'courses'],
   ['Add course', '＋', 'addCourse'],
+  ['Instructor Toolkit', '▣', 'toolkit'],
   ['Materials', '▥', 'materials'],
   ['My profile and ID', '♙', 'profile'],
+  ['My listing', '◎', 'listing'],
   ['Certificate verification', '◇', 'verify'],
   ['PBCS administration', '♜', 'central']
 ];
@@ -16,6 +18,7 @@ const guestCards = [
   {name:'courses', icon:'▤', title:'My courses', detail:'Your training record.'},
   {name:'addCourse', icon:'＋', title:'Add course', detail:'Record course dates and participant counts.'},
   {name:'materials', icon:'▥', title:'Materials', detail:'SK-03 Training Standard and programme documents.'},
+  {name:'listing', icon:'◎', title:'Instructor directory', detail:'Preview an optional listing. Publishing is not available yet.'},
   {name:'centres', icon:'⌂', title:'Training centres', detail:'Information for partner training centres.'}
 ];
 let current = 'home';
@@ -33,11 +36,13 @@ let skCourseMutationBusy = false;
 
 function nav() {
   const state = getAuthState();
-  document.getElementById('nav').innerHTML = tabs.filter(tab => ['home','courses','addCourse','materials','profile'].includes(tab[2])).map(tab => {
-    const locked = !isSignedIn(state);
+  document.getElementById('nav').innerHTML = tabs.filter(tab => ['home','courses','addCourse','toolkit','materials','profile','listing'].includes(tab[2])).map(tab => {
+    const preview = tab[2] === 'toolkit' || tab[2] === 'listing';
+    const locked = !isSignedIn(state) && !preview;
     return '<button type="button" class="nav-item ' + (current === tab[2] ? 'active ' : '') +
-      (locked ? 'nav-guest' : '') + '" onclick="go(\'' + tab[2] + '\')">' +
+      (preview ? 'is-preview' : locked ? 'nav-guest' : '') + '" onclick="go(\'' + tab[2] + '\')">' +
       '<span class="nav-icon">' + tab[1] + '</span><span class="nav-label">' + tab[0] + '</span>' +
+      (preview ? '<span class="preview-tag">Preview</span>' : '') +
       (locked ? '<span class="nav-lock" aria-label="Sign-in required">🔒</span>' : '') + '</button>';
   }).join('') +
   (isSignedIn(state) && state.isAdmin === true ?
@@ -73,6 +78,44 @@ function guestTeaser(item) {
     '<small>' + mk(item.detail) + '</small></button>';
 }
 
+// Both signed-in and signed-out visitors see the same offline demonstration.
+function toolkitInvite() {
+  return `<button class="toolkit-invite" type="button" onclick="go('toolkit')">
+    <span><strong>Instructor Toolkit</strong>
+    <small>Preview QR surveys, course statistics and four themes with sample data.</small></span>
+    <span class="preview-cta">Explore the demo →</span>
+  </button>`;
+}
+
+function showPreview() {
+  const view = document.getElementById('view');
+  if (current === 'toolkit') {
+    // Preserve the selected slide on an authorisation refresh.
+    if (!view.querySelector('#toolkit-frame')) {
+      view.innerHTML = `<iframe id="toolkit-frame" class="toolkit-frame" title="Instructor Toolkit preview with sample data"
+        sandbox="allow-scripts" referrerpolicy="no-referrer" src="assets/instructor-toolkit.html?v=preview1"></iframe>`;
+    }
+    return;
+  }
+  view.innerHTML = head('Instructor directory', 'Planned feature. The directory is not open yet.') +
+    `<section class="card listing-example">
+      <div class="eyebrow">Sample listing</div>
+      <h2>Bleeding control instructor</h2>
+      <p>Kraków, Poland · English and Polish</p>
+      <p>Help local schools and workplaces find training in their area.
+      Instructors will choose whether to appear in the directory.</p>
+      <p><strong>Preview only.</strong> Search, contact and publishing are disabled.</p>
+    </section>`;
+}
+
+// The sandbox contains only sample data. Accept a bounded height from this frame.
+window.addEventListener('message', event => {
+  const frame = document.getElementById('toolkit-frame');
+  if (!frame || event.source !== frame.contentWindow || event.origin !== 'null') return;
+  const height = event.data?.pbcsPreviewHeight;
+  if (Number.isInteger(height) && height >= 320 && height <= 4400) frame.style.height = height + 'px';
+});
+
 function drawGuest() {
   const v = document.getElementById('view');
   if (current === 'materials') return drawMaterials(getAuthState());
@@ -91,7 +134,7 @@ function drawGuest() {
   if (current === 'home') {
     v.innerHTML = head('Instructor portal', 'An individual account, PBCS-I number and authorisation status.',
       '<a class="button" href="account.html">Sign in</a>') +
-      '<div class="lock-grid">' + guestCards.map(guestTeaser).join('') + '</div>';
+      toolkitInvite() + '<div class="lock-grid">' + guestCards.map(guestTeaser).join('') + '</div>';
     return;
   }
   const item = guestCards.find(card => card.name === current);
@@ -542,7 +585,7 @@ function drawConnectedPortal() {
       '<section class="card sk-home-status"><h2>Authorisation status</h2>' +
       '<p><span class="tag ' + (active ? 'green' : 'gold') + '">' + status + '</span></p>' +
       '<p class="sk-home-validity">Valid until: <strong>' + expiry + '</strong></p></section></div>' +
-      '<h2 class="sk-home-heading">Quick access</h2>' +
+      toolkitInvite() + '<h2 class="sk-home-heading">Quick access</h2>' +
       '<div class="sk-home-links">' + actions + '</div>';
     return;
   }
@@ -572,6 +615,7 @@ function drawConnectedPortal() {
 }
 
 function draw() {
+  if (current === 'toolkit' || current === 'listing') return showPreview();
   if (window.SKAuth && window.SKAuth.isConfigured()) drawConnectedPortal();
   else drawGuest();
 }
@@ -584,6 +628,14 @@ function go(name, updateAddress = true) {
   document.getElementById('crumb').textContent = tabs.find(tab => tab[2] === name)?.[0] || 'Instructor dashboard';
   draw();
   window.scrollTo(0, 0);
+  if (name === 'toolkit' || name === 'listing') {
+    const preview = document.getElementById('view');
+    preview.tabIndex = -1;
+    preview.focus({preventScroll:true});
+    if (getComputedStyle(document.querySelector('.shell')).display === 'block') {
+      preview.scrollIntoView({block:'start',behavior:'instant'});
+    }
+  }
   // Re-verify the profile on navigation; the access event redraws it with fresh server data.
   if (name === 'profile' && window.SKAuth?.isConfigured()) {
     window.SKAuth.refresh().catch(() => {});
